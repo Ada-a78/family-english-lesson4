@@ -1,8 +1,11 @@
 {
   "slug": "lesson4",
-  "version": "v20260723",
-  "master_video": "lesson4-v20260723.mp4",
-  "master_video_bytes": 23758215,
+  "version": "hulunbuir-mixed-v20260723",
+  "master_video": "lesson4-hulunbuir-mixed-v20260723.mp4",
+  "master_video_bytes": 23763140,
+  "source_master_video_bytes": 29867522,
+  "public_video_transcoded": true,
+  "hosting_single_file_limit_bytes": 26214400,
   "interactive_speed_buttons": [
     0.5,
     0.75,
