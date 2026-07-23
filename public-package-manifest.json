@@ -1,0 +1,19 @@
+{
+  "slug": "lesson4",
+  "version": "v20260723",
+  "master_video": "lesson4-v20260723.mp4",
+  "master_video_bytes": 23758215,
+  "interactive_speed_buttons": [
+    0.5,
+    0.75,
+    1,
+    1.25,
+    1.5,
+    1.75,
+    2
+  ],
+  "default_speed": 1,
+  "seek_seconds": 15,
+  "ascii_public_asset_paths": true,
+  "copied_asset_count": 35
+}

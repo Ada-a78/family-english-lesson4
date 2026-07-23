@@ -1,0 +1,1663 @@
+{
+  "policy_version": 2,
+  "scope": "all_synthesized_content",
+  "inventory_reviewed": true,
+  "source_corpus_scanned": true,
+  "lexicon_sources": [
+    "book_master: 教材/多语言专名发音主词典.json（109/109页全书扫描）",
+    "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）",
+    "external_delta: 本课未提供课外资源"
+  ],
+  "synthesis_context_count": 143,
+  "proper_noun_occurrence_count": 58,
+  "language_switch_counts": {
+    "en-US": 54,
+    "zh-CN": 4
+  },
+  "glossary": [
+    {
+      "display": "Sara",
+      "aliases": [],
+      "native_form": "Sara",
+      "spoken_text": "Sara",
+      "spoken_language": "en-US",
+      "origin_language": "en-US",
+      "verification_status": "verified",
+      "pronunciation_basis": "教材明确以英语形式呈现，保留教材教学目标中的英语读法",
+      "routing_class": "established_english_form",
+      "speech_segments": [],
+      "category": "person",
+      "source_locations": [
+        "全书人物表第1页；Lesson 4 等",
+        "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
+      ],
+      "synthesized_occurrences": 11
+    },
+    {
+      "display": "Mike",
+      "aliases": [],
+      "native_form": "Mike",
+      "spoken_text": "Mike",
+      "spoken_language": "en-US",
+      "origin_language": "en-US",
+      "verification_status": "verified",
+      "pronunciation_basis": "教材明确以英语形式呈现，保留教材教学目标中的英语读法",
+      "routing_class": "established_english_form",
+      "speech_segments": [],
+      "category": "person",
+      "source_locations": [
+        "全书人物表第1页；多课主对话",
+        "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
+      ],
+      "synthesized_occurrences": 17
+    },
+    {
+      "display": "Beijing",
+      "aliases": [],
+      "native_form": "北京",
+      "spoken_text": "北京",
+      "spoken_language": "zh-CN",
+      "origin_language": "zh-CN",
+      "verification_status": "verified",
+      "pronunciation_basis": "教材拉丁拼写与权威中文原名、普通话读音复核",
+      "routing_class": "native_non_english_name",
+      "speech_segments": [],
+      "category": "city",
+      "source_locations": [
+        "Unit 1 Lessons 1–2",
+        "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
+      ],
+      "synthesized_occurrences": 3
+    },
+    {
+      "display": "Canada",
+      "aliases": [],
+      "native_form": "Canada",
+      "spoken_text": "Canada",
+      "spoken_language": "en-US",
+      "origin_language": "en-US",
+      "verification_status": "verified",
+      "pronunciation_basis": "教材明确以英语形式呈现，保留教材教学目标中的英语读法",
+      "routing_class": "established_english_form",
+      "speech_segments": [],
+      "category": "country",
+      "source_locations": [
+        "Unit 1 Lesson 1 与 Lesson 4",
+        "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
+      ],
+      "synthesized_occurrences": 14
+    },
+    {
+      "display": "University of Toronto",
+      "aliases": [],
+      "native_form": "University of Toronto",
+      "spoken_text": "University of Toronto",
+      "spoken_language": "en-US",
+      "origin_language": "en-US",
+      "verification_status": "verified",
+      "pronunciation_basis": "教材明确以英语形式呈现，保留教材教学目标中的英语读法",
+      "routing_class": "established_english_form",
+      "speech_segments": [],
+      "category": "institution",
+      "source_locations": [
+        "Unit 1 Lesson 4",
+        "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
+      ],
+      "synthesized_occurrences": 3
+    },
+    {
+      "display": "University of Ottawa",
+      "aliases": [],
+      "native_form": "University of Ottawa",
+      "spoken_text": "University of Ottawa",
+      "spoken_language": "en-US",
+      "origin_language": "en-US",
+      "verification_status": "verified",
+      "pronunciation_basis": "教材明确以英语形式呈现，保留教材教学目标中的英语读法",
+      "routing_class": "established_english_form",
+      "speech_segments": [],
+      "category": "institution",
+      "source_locations": [
+        "Unit 1 Lesson 4",
+        "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
+      ],
+      "synthesized_occurrences": 2
+    },
+    {
+      "display": "Toronto",
+      "aliases": [],
+      "native_form": "Toronto",
+      "spoken_text": "Toronto",
+      "spoken_language": "en-US",
+      "origin_language": "en-US",
+      "verification_status": "verified",
+      "pronunciation_basis": "教材明确以英语形式呈现，保留教材教学目标中的英语读法",
+      "routing_class": "established_english_form",
+      "speech_segments": [],
+      "category": "city",
+      "source_locations": [
+        "Unit 1 Lesson 4；Word List 第101页",
+        "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
+      ],
+      "synthesized_occurrences": 3
+    },
+    {
+      "display": "Ottawa",
+      "aliases": [],
+      "native_form": "Ottawa",
+      "spoken_text": "Ottawa",
+      "spoken_language": "en-US",
+      "origin_language": "en-US",
+      "verification_status": "verified",
+      "pronunciation_basis": "教材明确以英语形式呈现，保留教材教学目标中的英语读法",
+      "routing_class": "established_english_form",
+      "speech_segments": [],
+      "category": "city",
+      "source_locations": [
+        "Unit 1 Lesson 4；Word List 第101页",
+        "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
+      ],
+      "synthesized_occurrences": 0
+    },
+    {
+      "display": "Canadian Museum of History",
+      "aliases": [],
+      "native_form": "Canadian Museum of History",
+      "spoken_text": "Canadian Museum of History",
+      "spoken_language": "en-US",
+      "origin_language": "en-US",
+      "verification_status": "verified",
+      "pronunciation_basis": "教材明确以英语形式呈现，保留教材教学目标中的英语读法",
+      "routing_class": "established_english_form",
+      "speech_segments": [],
+      "category": "institution",
+      "source_locations": [
+        "Unit 1 Lesson 4",
+        "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
+      ],
+      "synthesized_occurrences": 2
+    },
+    {
+      "display": "Canada Science and Technology Museum",
+      "aliases": [],
+      "native_form": "Canada Science and Technology Museum",
+      "spoken_text": "Canada Science and Technology Museum",
+      "spoken_language": "en-US",
+      "origin_language": "en-US",
+      "verification_status": "verified",
+      "pronunciation_basis": "教材明确以英语形式呈现，保留教材教学目标中的英语读法",
+      "routing_class": "established_english_form",
+      "speech_segments": [],
+      "category": "institution",
+      "source_locations": [
+        "Unit 1 Lesson 4",
+        "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
+      ],
+      "synthesized_occurrences": 1
+    },
+    {
+      "display": "Hulunbuir Grassland",
+      "aliases": [],
+      "native_form": "呼伦贝尔草原",
+      "spoken_text": "呼伦贝尔草原",
+      "spoken_language": "zh-CN",
+      "origin_language": "zh-CN",
+      "verification_status": "verified",
+      "pronunciation_basis": "教材拉丁拼写与权威中文原名、普通话读音复核",
+      "routing_class": "native_non_english_name",
+      "speech_segments": [],
+      "category": "scenic_place",
+      "source_locations": [
+        "Unit 1 Project 教材第13页",
+        "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
+      ],
+      "synthesized_occurrences": 1
+    },
+    {
+      "display": "Miss Hare",
+      "aliases": [],
+      "native_form": "Miss Hare",
+      "spoken_text": "Miss Hare",
+      "spoken_language": "en-US",
+      "origin_language": "en-US",
+      "verification_status": "verified",
+      "pronunciation_basis": "教材第14页虚构角色名，由英语称呼 Miss 与普通英语词 hare 组成；hare 的美式读音按 Cambridge Dictionary 复核",
+      "routing_class": "established_english_form",
+      "speech_segments": [],
+      "category": "character",
+      "source_locations": [
+        "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）",
+        "教材第14页 Letters and Sounds"
+      ],
+      "synthesized_occurrences": 1
+    }
+  ],
+  "contexts": [
+    {
+      "context": "dialogue[1].english",
+      "text": "Sara and her friends went to a summer camp in Beijing this August.",
+      "matches": [
+        {
+          "matched_form": "Sara",
+          "display": "Sara",
+          "spoken_text": "Sara",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        },
+        {
+          "matched_form": "Beijing",
+          "display": "Beijing",
+          "spoken_text": "北京",
+          "spoken_language": "zh-CN",
+          "origin_language": "zh-CN",
+          "verification_status": "verified",
+          "category": "city"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "dialogue[2].english",
+      "text": "The camp was not far away from home, so they went there by bus.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "dialogue[3].english",
+      "text": "They had a good time at the summer camp.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "dialogue[4].english",
+      "text": "In the daytime, they climbed mountains and did sports.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "dialogue[5].english",
+      "text": "In the evening, they sang, danced and told stories.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "dialogue[6].english",
+      "text": "They enjoyed the time together and found it hard to say goodbye to one another.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "dialogue[7].english",
+      "text": "Mike flew back to Canada to see his grandparents this summer.",
+      "matches": [
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        },
+        {
+          "matched_form": "Canada",
+          "display": "Canada",
+          "spoken_text": "Canada",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "country"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "dialogue[8].english",
+      "text": "He helped them with a lot of chores.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "dialogue[9].english",
+      "text": "He also worked as a volunteer to help some Chinese students travel and learn in Canada.",
+      "matches": [
+        {
+          "matched_form": "Canada",
+          "display": "Canada",
+          "spoken_text": "Canada",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "country"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "dialogue[10].english",
+      "text": "They walked around the University of Toronto and the University of Ottawa together.",
+      "matches": [
+        {
+          "matched_form": "University of Toronto",
+          "display": "University of Toronto",
+          "spoken_text": "University of Toronto",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "institution"
+        },
+        {
+          "matched_form": "University of Ottawa",
+          "display": "University of Ottawa",
+          "spoken_text": "University of Ottawa",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "institution"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "dialogue[11].english",
+      "text": "They also visited Canadian Museum of History and Canada Science and Technology Museum.",
+      "matches": [
+        {
+          "matched_form": "Canadian Museum of History",
+          "display": "Canadian Museum of History",
+          "spoken_text": "Canadian Museum of History",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "institution"
+        },
+        {
+          "matched_form": "Canada Science and Technology Museum",
+          "display": "Canada Science and Technology Museum",
+          "spoken_text": "Canada Science and Technology Museum",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "institution"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "dialogue[12].english",
+      "text": "Before the students left Canada, Mike and these new friends watched an ice hockey game together.",
+      "matches": [
+        {
+          "matched_form": "Canada",
+          "display": "Canada",
+          "spoken_text": "Canada",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "country"
+        },
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.self_correction[1].sentence_model",
+      "text": "He also worked as a volunteer to help some Chinese students travel and learn in Canada.",
+      "matches": [
+        {
+          "matched_form": "Canada",
+          "display": "Canada",
+          "spoken_text": "Canada",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "country"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.self_correction[1].target_model",
+      "text": "worked",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.self_correction[2].sentence_model",
+      "text": "They walked around the University of Toronto and the University of Ottawa together.",
+      "matches": [
+        {
+          "matched_form": "University of Toronto",
+          "display": "University of Toronto",
+          "spoken_text": "University of Toronto",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "institution"
+        },
+        {
+          "matched_form": "University of Ottawa",
+          "display": "University of Ottawa",
+          "spoken_text": "University of Ottawa",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "institution"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.self_correction[2].target_model",
+      "text": "university",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.self_correction[3].sentence_model",
+      "text": "They also visited Canadian Museum of History.",
+      "matches": [
+        {
+          "matched_form": "Canadian Museum of History",
+          "display": "Canadian Museum of History",
+          "spoken_text": "Canadian Museum of History",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "institution"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.self_correction[3].target_model",
+      "text": "Canadian",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.checkpoints[1].question",
+      "text": "Where did Sara go this August?",
+      "matches": [
+        {
+          "matched_form": "Sara",
+          "display": "Sara",
+          "spoken_text": "Sara",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.checkpoints[1].answer",
+      "text": "She went to a summer camp in Beijing.",
+      "matches": [
+        {
+          "matched_form": "Beijing",
+          "display": "Beijing",
+          "spoken_text": "北京",
+          "spoken_language": "zh-CN",
+          "origin_language": "zh-CN",
+          "verification_status": "verified",
+          "category": "city"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "listen_and_say[1].question",
+      "text": "Where did Sara go this summer?",
+      "matches": [
+        {
+          "matched_form": "Sara",
+          "display": "Sara",
+          "spoken_text": "Sara",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "listen_and_say[1].answer",
+      "text": "She went to a summer camp in Beijing.",
+      "matches": [
+        {
+          "matched_form": "Beijing",
+          "display": "Beijing",
+          "spoken_text": "北京",
+          "spoken_language": "zh-CN",
+          "origin_language": "zh-CN",
+          "verification_status": "verified",
+          "category": "city"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "listen_and_say[2].question",
+      "text": "How did Sara get there?",
+      "matches": [
+        {
+          "matched_form": "Sara",
+          "display": "Sara",
+          "spoken_text": "Sara",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "listen_and_say[2].answer",
+      "text": "She went there by bus.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "listen_and_say[3].question",
+      "text": "What did Sara do there?",
+      "matches": [
+        {
+          "matched_form": "Sara",
+          "display": "Sara",
+          "spoken_text": "Sara",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "listen_and_say[3].answer",
+      "text": "She climbed mountains, did sports, sang, danced and told stories.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "listen_and_say[4].question",
+      "text": "Where did Mike go this summer?",
+      "matches": [
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "listen_and_say[4].answer",
+      "text": "He flew back to Canada.",
+      "matches": [
+        {
+          "matched_form": "Canada",
+          "display": "Canada",
+          "spoken_text": "Canada",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "country"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "listen_and_say[5].question",
+      "text": "How did Mike get there?",
+      "matches": [
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "listen_and_say[5].answer",
+      "text": "He flew there.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "listen_and_say[6].question",
+      "text": "What did Mike do there?",
+      "matches": [
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "listen_and_say[6].answer",
+      "text": "He helped his grandparents, worked as a volunteer, visited universities and museums, and watched an ice hockey game.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "role_play[1].prompt",
+      "text": "What did Sara do in the daytime?",
+      "matches": [
+        {
+          "matched_form": "Sara",
+          "display": "Sara",
+          "spoken_text": "Sara",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "role_play[1].answer",
+      "text": "She climbed mountains and did sports.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "role_play[2].prompt",
+      "text": "What did Sara do in the evening?",
+      "matches": [
+        {
+          "matched_form": "Sara",
+          "display": "Sara",
+          "spoken_text": "Sara",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "role_play[2].answer",
+      "text": "She sang, danced and told stories.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "role_play[3].prompt",
+      "text": "What did Mike do with his grandparents?",
+      "matches": [
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "role_play[3].answer",
+      "text": "He helped them with a lot of chores.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "role_play[4].prompt",
+      "text": "What did Mike do with the Chinese students?",
+      "matches": [
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "role_play[4].answer",
+      "text": "He helped them travel and learn in Canada.",
+      "matches": [
+        {
+          "matched_form": "Canada",
+          "display": "Canada",
+          "spoken_text": "Canada",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "country"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.checkpoints[2].question",
+      "text": "Mike flew back to ... to see his grandparents.",
+      "matches": [
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.checkpoints[2].answer",
+      "text": "Mike flew back to Canada to see his grandparents.",
+      "matches": [
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        },
+        {
+          "matched_form": "Canada",
+          "display": "Canada",
+          "spoken_text": "Canada",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "country"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[1].pairs[1].english",
+      "text": "Do you know anything about Sara’s and Mike’s summer vacation?",
+      "matches": [
+        {
+          "matched_form": "Sara",
+          "display": "Sara",
+          "spoken_text": "Sara",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        },
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[1].pairs[2].english",
+      "text": "Answer the questions and talk with your friends.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[1].pairs[3].english",
+      "text": "Where did he/she go this summer?",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[1].pairs[4].english",
+      "text": "How did he/she get there?",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[2].pairs[1].english",
+      "text": "What did he/she do there?",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[2].pairs[2].english",
+      "text": "Tell your friends about Sara’s and Mike’s summer stories.",
+      "matches": [
+        {
+          "matched_form": "Sara",
+          "display": "Sara",
+          "spoken_text": "Sara",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        },
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[2].pairs[3].english",
+      "text": "Where did they go?",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[2].pairs[4].english",
+      "text": "How did they get there?",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[3].pairs[1].english",
+      "text": "Make an album about your summer vacation.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[3].pairs[2].english",
+      "text": "Think about a place you visited this summer and choose a photo or draw a picture of it.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[3].pairs[3].english",
+      "text": "Talk about these questions with your friends.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[4].pairs[1].english",
+      "text": "How was your summer vacation?",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[4].pairs[2].english",
+      "text": "Where did you go?",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[4].pairs[3].english",
+      "text": "Whom did you go with?",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[4].pairs[4].english",
+      "text": "What did you do there?",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[5].pairs[1].english",
+      "text": "Write your summer story on a piece of paper and stick your photo or picture on it.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[5].pairs[2].english",
+      "text": "Make your group’s summer vacation album and share it in class.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[6].pairs[1].english",
+      "text": "I can talk well about my summer vacation.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[6].pairs[2].english",
+      "text": "I can write a good summer story.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[6].pairs[3].english",
+      "text": "I can work well in groups and share our summer vacation album.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[7].pairs[1].english",
+      "text": "I’d like you to meet a cute hare.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[7].pairs[2].english",
+      "text": "She likes to sit on a small chair,",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[7].pairs[3].english",
+      "text": "Combing her beautiful white hair.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[8].pairs[1].english",
+      "text": "Look, Miss Hare is standing over there.",
+      "matches": [
+        {
+          "matched_form": "Miss Hare",
+          "display": "Miss Hare",
+          "spoken_text": "Miss Hare",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "character"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[8].pairs[2].english",
+      "text": "She will travel with her friends by air,",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[8].pairs[3].english",
+      "text": "With two pairs of rare shoes to share.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[9].pairs[1].english",
+      "text": "Be careful. The water is hot.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[9].pairs[2].english",
+      "text": "A girl is sitting on a chair.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[9].pairs[3].english",
+      "text": "She has long hair.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[10].pairs[1].english",
+      "text": "I want to share the book with my best friend.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[10].pairs[2].english",
+      "text": "Where there is a will, there is a way.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[10].pairs[3].english",
+      "text": "The funny dog wears a pair of shoes.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.model_pages[1].pairs[1].english",
+      "text": "This summer, my family and I went to Hulunbuir Grassland.",
+      "matches": [
+        {
+          "matched_form": "Hulunbuir Grassland",
+          "display": "Hulunbuir Grassland",
+          "spoken_text": "呼伦贝尔草原",
+          "spoken_language": "zh-CN",
+          "origin_language": "zh-CN",
+          "verification_status": "verified",
+          "category": "scenic_place"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.model_pages[1].pairs[2].english",
+      "text": "We travelled there by car.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.model_pages[1].pairs[3].english",
+      "text": "My brother and I ran and played on the grass.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.model_pages[2].pairs[1].english",
+      "text": "That was so much fun!",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.model_pages[2].pairs[2].english",
+      "text": "We were also happy to see many beautiful flowers.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.model_pages[3].pairs[1].english",
+      "text": "It was a wonderful time on the grassland.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.model_pages[3].pairs[2].english",
+      "text": "I will always remember this special summer.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[1].headword",
+      "text": "daytime",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[1].collocation",
+      "text": "in the daytime",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[1].sentence",
+      "text": "The children climbed mountains in the daytime.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[1].headword_repeat",
+      "text": "daytime",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[2].headword",
+      "text": "one another",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[2].collocation",
+      "text": "say goodbye to one another",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[2].sentence",
+      "text": "They found it hard to say goodbye to one another.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[2].headword_repeat",
+      "text": "one another",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[3].headword",
+      "text": "fly back",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[3].collocation",
+      "text": "fly back to Canada",
+      "matches": [
+        {
+          "matched_form": "Canada",
+          "display": "Canada",
+          "spoken_text": "Canada",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "country"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[3].sentence",
+      "text": "Mike flew back to Canada this summer.",
+      "matches": [
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        },
+        {
+          "matched_form": "Canada",
+          "display": "Canada",
+          "spoken_text": "Canada",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "country"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[3].headword_repeat",
+      "text": "fly back",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[4].headword",
+      "text": "university",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[4].collocation",
+      "text": "a famous university",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[4].sentence",
+      "text": "They walked around two universities.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[4].headword_repeat",
+      "text": "university",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[5].headword",
+      "text": "Toronto",
+      "matches": [
+        {
+          "matched_form": "Toronto",
+          "display": "Toronto",
+          "spoken_text": "Toronto",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "city"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[5].collocation",
+      "text": "the University of Toronto",
+      "matches": [
+        {
+          "matched_form": "University of Toronto",
+          "display": "University of Toronto",
+          "spoken_text": "University of Toronto",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "institution"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[5].sentence",
+      "text": "Toronto is a city in Canada.",
+      "matches": [
+        {
+          "matched_form": "Toronto",
+          "display": "Toronto",
+          "spoken_text": "Toronto",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "city"
+        },
+        {
+          "matched_form": "Canada",
+          "display": "Canada",
+          "spoken_text": "Canada",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "country"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "vocabulary[5].headword_repeat",
+      "text": "Toronto",
+      "matches": [
+        {
+          "matched_form": "Toronto",
+          "display": "Toronto",
+          "spoken_text": "Toronto",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "city"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.checkpoints[3].question",
+      "text": "What did Sara and her friends do in the daytime and in the evening?",
+      "matches": [
+        {
+          "matched_form": "Sara",
+          "display": "Sara",
+          "spoken_text": "Sara",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.checkpoints[3].answer",
+      "text": "They climbed mountains and did sports in the daytime, and sang, danced and told stories in the evening.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "grammar[1].examples[1]",
+      "text": "They climbed mountains and did sports.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "grammar[1].examples[2]",
+      "text": "They sang, danced and told stories.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "grammar[1].examples[3]",
+      "text": "Mike flew back to Canada.",
+      "matches": [
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        },
+        {
+          "matched_form": "Canada",
+          "display": "Canada",
+          "spoken_text": "Canada",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "country"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "grammar[2].examples[1]",
+      "text": "The camp was not far away from home, so they went there by bus.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "grammar[2].examples[2]",
+      "text": "It was sunny, so we played outside.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "grammar[3].examples[1]",
+      "text": "They found it hard to say goodbye to one another.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "grammar[3].examples[2]",
+      "text": "I find it hard to get up early.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[1].letter_names[1]",
+      "text": "a",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[1].letter_names[2]",
+      "text": "r",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[1].letter_names[3]",
+      "text": "e",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[1].examples[1]",
+      "text": "careful",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[1].examples[2]",
+      "text": "share",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[1].examples[3]",
+      "text": "hare",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[1].examples[4]",
+      "text": "rare",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[2].letter_names[1]",
+      "text": "a",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[2].letter_names[2]",
+      "text": "i",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[2].letter_names[3]",
+      "text": "r",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[2].examples[1]",
+      "text": "air",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[2].examples[2]",
+      "text": "chair",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[2].examples[3]",
+      "text": "hair",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[2].examples[4]",
+      "text": "pair",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[3].letter_names[1]",
+      "text": "e",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[3].letter_names[2]",
+      "text": "r",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[3].letter_names[3]",
+      "text": "e",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[3].examples[1]",
+      "text": "there",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[3].examples[2]",
+      "text": "where",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[3].examples[3]",
+      "text": "somewhere",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "phonics[3].examples[4]",
+      "text": "everywhere",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.checkpoints[4].question",
+      "text": "Retell Mike’s summer story: family, volunteering, places, and activity.",
+      "matches": [
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.checkpoints[4].answer",
+      "text": "Mike flew back to Canada, helped his grandparents, worked as a volunteer, visited universities and museums, and watched an ice hockey game.",
+      "matches": [
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        },
+        {
+          "matched_form": "Canada",
+          "display": "Canada",
+          "spoken_text": "Canada",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "country"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "quiz[1].question",
+      "text": "Why did Sara and her friends go to the camp by bus?",
+      "matches": [
+        {
+          "matched_form": "Sara",
+          "display": "Sara",
+          "spoken_text": "Sara",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "quiz[1].answer",
+      "text": "Because the camp was not far away from home.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "quiz[2].question",
+      "text": "What did Mike do as a volunteer?",
+      "matches": [
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "quiz[2].answer",
+      "text": "He helped some Chinese students travel and learn in Canada.",
+      "matches": [
+        {
+          "matched_form": "Canada",
+          "display": "Canada",
+          "spoken_text": "Canada",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "country"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "quiz[3].question",
+      "text": "What did Mike and his new friends watch before the students left Canada?",
+      "matches": [
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        },
+        {
+          "matched_form": "Canada",
+          "display": "Canada",
+          "spoken_text": "Canada",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "country"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "quiz[3].answer",
+      "text": "They watched an ice hockey game together.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "completion.narration_segments[2]",
+      "text": "Where, How, What",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "completion.narration_segments[4]",
+      "text": "a, r, e",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "completion.narration_segments[6]",
+      "text": "a, i, r",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "completion.narration_segments[8]",
+      "text": "e, r, e",
+      "matches": [],
+      "segmentation_applied": true
+    }
+  ],
+  "unsegmented_known_occurrences": [],
+  "unresolved_pronunciations": []
+}
