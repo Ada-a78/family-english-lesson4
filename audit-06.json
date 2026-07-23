@@ -3,7 +3,7 @@
   "items": [
     {
       "pattern": "are",
-      "visible_common_sound": "/er/",
+      "visible_common_sound": "/ɛər/",
       "grapheme_audio_covered": true,
       "common_sound_audio_covered_on_main_page": true,
       "common_sound_audio_covered_on_exception_page": true,
@@ -19,7 +19,7 @@
     },
     {
       "pattern": "air",
-      "visible_common_sound": "/er/",
+      "visible_common_sound": "/ɛər/",
       "grapheme_audio_covered": true,
       "common_sound_audio_covered_on_main_page": true,
       "common_sound_audio_covered_on_exception_page": false,
@@ -35,7 +35,7 @@
     },
     {
       "pattern": "ere",
-      "visible_common_sound": "/er/",
+      "visible_common_sound": "/ɛər/",
       "grapheme_audio_covered": true,
       "common_sound_audio_covered_on_main_page": true,
       "common_sound_audio_covered_on_exception_page": true,

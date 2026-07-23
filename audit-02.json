@@ -8,10 +8,10 @@
     "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）",
     "external_delta: 本课未提供课外资源"
   ],
-  "synthesis_context_count": 155,
-  "proper_noun_occurrence_count": 58,
+  "synthesis_context_count": 170,
+  "proper_noun_occurrence_count": 60,
   "language_switch_counts": {
-    "en-US": 54,
+    "en-US": 56,
     "zh-CN": 3,
     "mixed": 1
   },
@@ -32,7 +32,7 @@
         "全书人物表第1页；Lesson 4 等",
         "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
       ],
-      "synthesized_occurrences": 11
+      "synthesized_occurrences": 12
     },
     {
       "display": "Mike",
@@ -50,7 +50,7 @@
         "全书人物表第1页；多课主对话",
         "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
       ],
-      "synthesized_occurrences": 17
+      "synthesized_occurrences": 18
     },
     {
       "display": "Beijing",
@@ -1502,6 +1502,116 @@
     {
       "context": "grammar[3].examples[2]",
       "text": "I find it hard to get up early.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "tense_inventory.did_rule.intro[2].english",
+      "text": "did",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "tense_inventory.did_rule.examples[1]",
+      "text": "Where did you go?",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "tense_inventory.did_rule.explanations[1][1].english",
+      "text": "did go",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "tense_inventory.did_rule.explanations[1][3].english",
+      "text": "did went",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "tense_inventory.did_rule.examples[2]",
+      "text": "What did Sara do?",
+      "matches": [
+        {
+          "matched_form": "Sara",
+          "display": "Sara",
+          "spoken_text": "Sara",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "tense_inventory.did_rule.explanations[2][1].english",
+      "text": "did do",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "tense_inventory.did_rule.explanations[2][3].english",
+      "text": "did did",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "tense_inventory.did_rule.examples[3]",
+      "text": "How did Mike get there?",
+      "matches": [
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "tense_inventory.did_rule.explanations[3][1].english",
+      "text": "did get",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "tense_inventory.did_rule.explanations[3][3].english",
+      "text": "did got",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "tense_inventory.other_tenses.intro[2].english",
+      "text": "will",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "tense_inventory.other_tenses[1]",
+      "text": "will travel",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "tense_inventory.other_tenses[1].explanation[2].english",
+      "text": "will",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "tense_inventory.other_tenses[2]",
+      "text": "will remember",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "tense_inventory.other_tenses[2].explanation[2].english",
+      "text": "will",
       "matches": [],
       "segmentation_applied": true
     },

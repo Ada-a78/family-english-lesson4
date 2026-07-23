@@ -1,363 +1,121 @@
 {
-  "policy_version": "think-share-sentence-pair-v1",
-  "pair_count": 39,
-  "english_without_chinese_count": 0,
-  "chinese_without_english_count": 0,
-  "multi_sentence_paragraph_count": 0,
-  "adjacent_pair_count": 39,
-  "audio_order": "English -> Chinese",
-  "status": "passed",
-  "pairs": [
+  "policy_version": "single-american-broad-ipa-epsilon-air-v1",
+  "label": "统一美式宽式 IPA（AIR 韵统一写 /ɛər/）",
+  "reference_key_url": "https://www.dictionary.com/articles/key-to-ipa-pronunciations",
+  "rhotic_air_vowel": "/ɛər/",
+  "primary_stress_mark": "ˈ",
+  "mixed_transcription_system_count": 0,
+  "legacy_simplified_er_display_count": 0,
+  "ascii_apostrophe_stress_count": 0,
+  "items": [
     {
-      "context": "think_share.pages[1].pairs[1]",
-      "page_title": "Activity 1：先读懂任务",
-      "english": "Do you know anything about Sara’s and Mike’s summer vacation?",
-      "chinese": "你了解萨拉和迈克的暑假吗？",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
+      "pattern": "are",
+      "display_sound": "/ɛər/",
+      "examples": [
+        {
+          "word": "careful",
+          "ipa": "/ˈkɛər.fəl/"
+        },
+        {
+          "word": "share",
+          "ipa": "/ʃɛər/"
+        },
+        {
+          "word": "hare",
+          "ipa": "/hɛər/"
+        },
+        {
+          "word": "rare",
+          "ipa": "/rɛər/"
+        }
+      ],
+      "exceptions": [
+        [
+          "are",
+          "/ɑr/",
+          "注意：单词 are 是 be 动词，强读式为 /ɑr/，不是本页的 /ɛər/。"
+        ]
+      ],
+      "source_url": "https://www.dictionary.com/browse/hare",
+      "checks": {
+        "declared_air_vowel_used": true,
+        "no_legacy_simplified_er_display": true,
+        "no_ascii_apostrophe_stress": true,
+        "all_examples_have_delimited_ipa": true,
+        "authoritative_source_declared": true
+      },
       "status": "passed"
     },
     {
-      "context": "think_share.pages[1].pairs[2]",
-      "page_title": "Activity 1：先读懂任务",
-      "english": "Answer the questions and talk with your friends.",
-      "chinese": "回答这些问题，并和朋友讨论。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
+      "pattern": "air",
+      "display_sound": "/ɛər/",
+      "examples": [
+        {
+          "word": "air",
+          "ipa": "/ɛər/"
+        },
+        {
+          "word": "chair",
+          "ipa": "/tʃɛər/"
+        },
+        {
+          "word": "hair",
+          "ipa": "/hɛər/"
+        },
+        {
+          "word": "pair",
+          "ipa": "/pɛər/"
+        }
+      ],
+      "exceptions": [],
+      "source_url": "https://www.dictionary.com/browse/air",
+      "checks": {
+        "declared_air_vowel_used": true,
+        "no_legacy_simplified_er_display": true,
+        "no_ascii_apostrophe_stress": true,
+        "all_examples_have_delimited_ipa": true,
+        "authoritative_source_declared": true
+      },
       "status": "passed"
     },
     {
-      "context": "think_share.pages[1].pairs[3]",
-      "page_title": "Activity 1：先读懂任务",
-      "english": "Where did he/she go this summer?",
-      "chinese": "他/她今年夏天去了哪里？",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[1].pairs[4]",
-      "page_title": "Activity 1：先读懂任务",
-      "english": "How did he/she get there?",
-      "chinese": "他/她是怎样到那里的？",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[2].pairs[1]",
-      "page_title": "Activity 1–2：继续复述",
-      "english": "What did he/she do there?",
-      "chinese": "他/她在那里做了什么？",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[2].pairs[2]",
-      "page_title": "Activity 1–2：继续复述",
-      "english": "Tell your friends about Sara’s and Mike’s summer stories.",
-      "chinese": "把萨拉和迈克的暑假故事讲给朋友听。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[2].pairs[3]",
-      "page_title": "Activity 1–2：继续复述",
-      "english": "Where did they go?",
-      "chinese": "他们去了哪里？",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[2].pairs[4]",
-      "page_title": "Activity 1–2：继续复述",
-      "english": "How did they get there?",
-      "chinese": "他们是怎样到那里的？",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[3].pairs[1]",
-      "page_title": "Project：制作暑假相册 1 / 3",
-      "english": "Make an album about your summer vacation.",
-      "chinese": "制作一本关于你暑假的相册。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[3].pairs[2]",
-      "page_title": "Project：制作暑假相册 1 / 3",
-      "english": "Think about a place you visited this summer and choose a photo or draw a picture of it.",
-      "chinese": "想一想今年夏天你去过的一个地方，选一张照片，或者把它画下来。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[3].pairs[3]",
-      "page_title": "Project：制作暑假相册 1 / 3",
-      "english": "Talk about these questions with your friends.",
-      "chinese": "和朋友讨论下面这些问题。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[4].pairs[1]",
-      "page_title": "Project：三个写作问题",
-      "english": "How was your summer vacation?",
-      "chinese": "你的暑假过得怎么样？",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[4].pairs[2]",
-      "page_title": "Project：三个写作问题",
-      "english": "Where did you go?",
-      "chinese": "你去了哪里？",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[4].pairs[3]",
-      "page_title": "Project：三个写作问题",
-      "english": "Whom did you go with?",
-      "chinese": "你和谁一起去的？",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[4].pairs[4]",
-      "page_title": "Project：三个写作问题",
-      "english": "What did you do there?",
-      "chinese": "你在那里做了什么？",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[5].pairs[1]",
-      "page_title": "Project：制作暑假相册 2 / 3",
-      "english": "Write your summer story on a piece of paper and stick your photo or picture on it.",
-      "chinese": "把你的暑假故事写在一张纸上，再把照片或图画贴上去。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[5].pairs[2]",
-      "page_title": "Project：制作暑假相册 2 / 3",
-      "english": "Make your group’s summer vacation album and share it in class.",
-      "chinese": "制作小组暑假相册，并在班里分享。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[6].pairs[1]",
-      "page_title": "Project：自我评价",
-      "english": "I can talk well about my summer vacation.",
-      "chinese": "我能清楚地谈论自己的暑假。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[6].pairs[2]",
-      "page_title": "Project：自我评价",
-      "english": "I can write a good summer story.",
-      "chinese": "我能写好一篇暑假故事。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[6].pairs[3]",
-      "page_title": "Project：自我评价",
-      "english": "I can work well in groups and share our summer vacation album.",
-      "chinese": "我能与小组成员合作，并分享我们的暑假相册。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[7].pairs[1]",
-      "page_title": "Letters and Sounds：短诗 1 / 2",
-      "english": "I’d like you to meet a cute hare.",
-      "chinese": "我想请你认识一只可爱的野兔。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[7].pairs[2]",
-      "page_title": "Letters and Sounds：短诗 1 / 2",
-      "english": "She likes to sit on a small chair,",
-      "chinese": "她喜欢坐在一把小椅子上，",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[7].pairs[3]",
-      "page_title": "Letters and Sounds：短诗 1 / 2",
-      "english": "Combing her beautiful white hair.",
-      "chinese": "梳理她那漂亮的白色毛发。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[8].pairs[1]",
-      "page_title": "Letters and Sounds：短诗 2 / 2",
-      "english": "Look, Miss Hare is standing over there.",
-      "chinese": "看，野兔小姐正站在那边。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[8].pairs[2]",
-      "page_title": "Letters and Sounds：短诗 2 / 2",
-      "english": "She will travel with her friends by air,",
-      "chinese": "她将和朋友们乘飞机旅行，",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[8].pairs[3]",
-      "page_title": "Letters and Sounds：短诗 2 / 2",
-      "english": "With two pairs of rare shoes to share.",
-      "chinese": "还带着两双稀有的鞋和大家分享。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[9].pairs[1]",
-      "page_title": "Listen, write and read aloud：答案 1 / 2",
-      "english": "Be careful. The water is hot.",
-      "chinese": "小心。水很烫。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[9].pairs[2]",
-      "page_title": "Listen, write and read aloud：答案 1 / 2",
-      "english": "A girl is sitting on a chair.",
-      "chinese": "一个女孩正坐在椅子上。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[9].pairs[3]",
-      "page_title": "Listen, write and read aloud：答案 1 / 2",
-      "english": "She has long hair.",
-      "chinese": "她留着长发。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[10].pairs[1]",
-      "page_title": "Listen, write and read aloud：答案 2 / 2",
-      "english": "I want to share the book with my best friend.",
-      "chinese": "我想和我最好的朋友分享这本书。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[10].pairs[2]",
-      "page_title": "Listen, write and read aloud：答案 2 / 2",
-      "english": "Where there is a will, there is a way.",
-      "chinese": "有志者，事竟成。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.pages[10].pairs[3]",
-      "page_title": "Listen, write and read aloud：答案 2 / 2",
-      "english": "The funny dog wears a pair of shoes.",
-      "chinese": "这只滑稽的狗穿着一双鞋。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.model_pages[1].pairs[1]",
-      "page_title": "教材暑假故事示范 1 / 3",
-      "english": "This summer, my family and I went to Hulunbuir Grassland.",
-      "chinese": "今年夏天，我和家人去了呼伦贝尔草原。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.model_pages[1].pairs[2]",
-      "page_title": "教材暑假故事示范 1 / 3",
-      "english": "We travelled there by car.",
-      "chinese": "我们乘汽车去了那里。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.model_pages[1].pairs[3]",
-      "page_title": "教材暑假故事示范 1 / 3",
-      "english": "My brother and I ran and played on the grass.",
-      "chinese": "我和弟弟在草地上奔跑、玩耍。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.model_pages[2].pairs[1]",
-      "page_title": "教材暑假故事示范 2 / 3",
-      "english": "That was so much fun!",
-      "chinese": "那真是太有趣了！",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.model_pages[2].pairs[2]",
-      "page_title": "教材暑假故事示范 2 / 3",
-      "english": "We were also happy to see many beautiful flowers.",
-      "chinese": "看到许多美丽的花儿，我们也很开心。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.model_pages[3].pairs[1]",
-      "page_title": "教材暑假故事示范 3 / 3",
-      "english": "It was a wonderful time on the grassland.",
-      "chinese": "那是我们在草原上度过的一段美好时光。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
-      "status": "passed"
-    },
-    {
-      "context": "think_share.model_pages[3].pairs[2]",
-      "page_title": "教材暑假故事示范 3 / 3",
-      "english": "I will always remember this special summer.",
-      "chinese": "我会永远记住这个特别的夏天。",
-      "adjacent_on_same_card": true,
-      "audio_order": "English -> Chinese",
+      "pattern": "ere",
+      "display_sound": "/ɛər/",
+      "examples": [
+        {
+          "word": "there",
+          "ipa": "/ðɛər/"
+        },
+        {
+          "word": "where",
+          "ipa": "/wɛər/"
+        },
+        {
+          "word": "somewhere",
+          "ipa": "/ˈsʌm.wɛər/"
+        },
+        {
+          "word": "everywhere",
+          "ipa": "/ˈɛv.ri.wɛər/"
+        }
+      ],
+      "exceptions": [
+        [
+          "were",
+          "/wɝ/",
+          "注意：单词 were 完整读 /wɝ/，不是本页的 /ɛər/。"
+        ]
+      ],
+      "source_url": "https://www.dictionary.com/browse/there",
+      "checks": {
+        "declared_air_vowel_used": true,
+        "no_legacy_simplified_er_display": true,
+        "no_ascii_apostrophe_stress": true,
+        "all_examples_have_delimited_ipa": true,
+        "authoritative_source_declared": true
+      },
       "status": "passed"
     }
-  ]
+  ],
+  "status": "passed"
 }

@@ -1,31 +1,43 @@
 {
-  "policy_version": "possessive-inflection-and-mixed-name-component-v1",
-  "possessive_rule": "English possessive 's is /s/, /z/, or /ɪz/ according to the final spoken sound; it must stay attached to the base word in one en-US request",
-  "possessive_items": [
+  "policy_version": "key-english-final-pcm-and-routing-gate-v1",
+  "scope": [
+    "pronunciation self-correction targets",
+    "vocabulary headwords",
+    "vocabulary collocations",
+    "vocabulary derived example sentences",
+    "grammar example sentences",
+    "phonics common and exception sounds",
+    "phonics example and exception words"
+  ],
+  "english_voice": "Samantha",
+  "english_variety": "General American",
+  "source_english_rate": 150,
+  "vocabulary_teacher_model_repetitions": 3,
+  "vocabulary_learner_response_repetitions": 3,
+  "self_correction_target_model_repetitions": 3,
+  "raw_ipa_sent_to_ordinary_tts_count": 0,
+  "english_embedded_in_mandarin_tts_count": 0,
+  "critical_pcm_row_count": 71,
+  "critical_pcm_rows": [
     {
-      "surface": "Children's",
-      "base": "Children",
-      "required_suffix_realization": "/z/",
-      "expected_ipa": "/ˈtʃɪldrənz/",
-      "actual_synthesis_text": "Children's",
-      "authoritative_source_url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/possessive-s",
-      "accepted_asr_labels": [
-        "children's"
-      ],
-      "rejected_asr_confusions": [
-        "children"
-      ],
-      "recognized_words": [
-        "[unk]",
-        "children's",
-        "children's"
-      ],
-      "timeline_route_occurrences": [],
-      "pcm_sha256": "55cbe55ebecbeec2f4525efa090bb3f450fdae9b7857c0cc3afe77d387b97797",
+      "context": "retrieval_practice.self_correction[1].target_model",
+      "display_text": "worked",
+      "expected_ipa": "/wɝkt/",
+      "authoritative_source_url": "https://www.merriam-webster.com/dictionary/worked",
+      "synthesis_route": "reviewed General American lexical target",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 135,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 0.544,
+      "pcm_sha256": "2733dd185c83b9a515e295428ef38cc523774a6c8cfa5025572878a4662e366a",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
       "final_pcm_metrics": {
-        "peak_amplitude": 21485,
-        "rms_amplitude": 4504.8,
-        "effective_sound_seconds": 0.72,
+        "peak_amplitude": 22082,
+        "rms_amplitude": 4046.29,
+        "effective_sound_seconds": 0.34,
         "clipped_sample_count": 0,
         "checks": {
           "not_silent": true,
@@ -34,59 +46,1041 @@
         },
         "status": "passed"
       },
-      "checks": {
-        "expected_surface_recognized_twice": true,
-        "base_without_required_ending_not_recognized": true,
-        "suffix_joined_to_base_in_every_timeline_occurrence": true,
-        "no_isolated_apostrophe_tts_request": true
+      "status": "passed"
+    },
+    {
+      "context": "retrieval_practice.self_correction[2].target_model",
+      "display_text": "university",
+      "expected_ipa": "/ˌju.nəˈvɝ.sə.ti/",
+      "authoritative_source_url": "https://dictionary.cambridge.org/pronunciation/english/university",
+      "synthesis_route": "reviewed General American lexical target",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 135,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 0.975,
+      "pcm_sha256": "9c0f3dde7cebacd4ca55c2d17d89f231eb0d100da3afc0d36ad7fa8d882b9e44",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 22594,
+        "rms_amplitude": 5625.06,
+        "effective_sound_seconds": 0.91,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
       },
       "status": "passed"
     },
     {
-      "surface": "Sara’s",
-      "base": "Sara",
-      "required_suffix_realization": "/z/",
-      "expected_ipa": "/ˈsɛrəz/",
-      "actual_synthesis_text": "Sara's",
-      "authoritative_source_url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/possessive-s",
-      "accepted_asr_labels": [
-        "sara's",
-        "sarah's"
-      ],
-      "rejected_asr_confusions": [
-        "sara",
-        "sarah"
-      ],
-      "recognized_words": [
-        "sarah's",
-        "sarah's"
-      ],
-      "timeline_route_occurrences": [
-        {
-          "surface": "Sara’s",
-          "base_display": "Sara",
-          "synthesis_text": "Sara's",
-          "spoken_language": "en-US",
-          "suffix_attached_to_base_request": true,
-          "isolated_punctuation_tts_request": false,
-          "status": "passed",
-          "context": "think_share.pages[1].pairs[1].english"
-        },
-        {
-          "surface": "Sara’s",
-          "base_display": "Sara",
-          "synthesis_text": "Sara's",
-          "spoken_language": "en-US",
-          "suffix_attached_to_base_request": true,
-          "isolated_punctuation_tts_request": false,
-          "status": "passed",
-          "context": "think_share.pages[2].pairs[2].english"
-        }
-      ],
-      "pcm_sha256": "f9ea4c76a070ed113646c4f8f1cb35ac8b6ef4834eafe89c5917e819bee3bfc0",
+      "context": "retrieval_practice.self_correction[3].target_model",
+      "display_text": "Canadian",
+      "expected_ipa": "/kəˈneɪ.di.ən/",
+      "authoritative_source_url": "https://dictionary.cambridge.org/us/pronunciation/english/canadian",
+      "synthesis_route": "reviewed General American lexical target",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 135,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 0.816,
+      "pcm_sha256": "427dda4d6baa83a27fd4daa7f9a993b31809b360f69846c12516c51a3e308314",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
       "final_pcm_metrics": {
-        "peak_amplitude": 23549,
-        "rms_amplitude": 4420.2,
+        "peak_amplitude": 21341,
+        "rms_amplitude": 5928.76,
+        "effective_sound_seconds": 0.76,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "vocabulary[1].headword",
+      "display_text": "daytime",
+      "expected_ipa": "/ˈdeɪtaɪm/",
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English vocabulary headword",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 0.735,
+      "pcm_sha256": "88999165af5b007e19f2562f069b182280f060ddf61b9b60beb1aa48de3cef29",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23525,
+        "rms_amplitude": 5005.36,
+        "effective_sound_seconds": 0.67,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "vocabulary[1].collocation",
+      "display_text": "in the daytime",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English vocabulary collocation",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 1.018,
+      "pcm_sha256": "4ef9c94692b5d36a13e69923fb6e24a00f80879d1b81f74dc20af7fd31487dae",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23124,
+        "rms_amplitude": 5428.73,
+        "effective_sound_seconds": 0.94,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "vocabulary[1].derived_example_sentence",
+      "display_text": "The children climbed mountains in the daytime.",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English derived example sentence",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 2.598,
+      "pcm_sha256": "3f389ea57b953368fa406543eed9fc0eeeb15013b6df10177524e187abe98ff9",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23432,
+        "rms_amplitude": 5650.48,
+        "effective_sound_seconds": 2.49,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "vocabulary[2].headword",
+      "display_text": "one another",
+      "expected_ipa": "/ˌwʌn əˈnʌðər/",
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English vocabulary headword",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 0.766,
+      "pcm_sha256": "4f630ab191335017d5e6b587287996bce82a3c3837b97c8f76bd4af452925a73",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 25608,
+        "rms_amplitude": 6063.66,
+        "effective_sound_seconds": 0.71,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "vocabulary[2].collocation",
+      "display_text": "say goodbye to one another",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English vocabulary collocation",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 1.626,
+      "pcm_sha256": "ef8845cdf8d7ca5b44ccefd5cac6c0c70bd58a2a361f6212eb31e1143941c35e",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 28442,
+        "rms_amplitude": 5489.4,
+        "effective_sound_seconds": 1.54,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "vocabulary[2].derived_example_sentence",
+      "display_text": "They found it hard to say goodbye to one another.",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English derived example sentence",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 2.609,
+      "pcm_sha256": "27b2e0e16f71a6ca10d0601079e9c77bddd6d8cf32162a43f9f689dd29c5bcdc",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 27417,
+        "rms_amplitude": 5484.63,
+        "effective_sound_seconds": 2.53,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "vocabulary[3].headword",
+      "display_text": "fly back",
+      "expected_ipa": "/flaɪ bæk/",
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English vocabulary headword",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 0.823,
+      "pcm_sha256": "a7b8c806d5713834c34951568145a949fb5a43d09811c6d5fb8375451ccc4451",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23659,
+        "rms_amplitude": 4642.03,
+        "effective_sound_seconds": 0.61,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "vocabulary[3].collocation",
+      "display_text": "fly back to Canada",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English vocabulary collocation",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 1.642,
+      "pcm_sha256": "6825b183dae2bd79ef0ddc0d56fdcfe80a354b09ba6c413802982c7a28e45b15",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23620,
+        "rms_amplitude": 4904.38,
+        "effective_sound_seconds": 1.39,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "vocabulary[3].derived_example_sentence",
+      "display_text": "Mike flew back to Canada this summer.",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English derived example sentence",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 2.787,
+      "pcm_sha256": "a3a1b0d9e32fc0059cc49a1e1649b1ac50c5a494999a19342248254ecf740555",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 25428,
+        "rms_amplitude": 4875.4,
+        "effective_sound_seconds": 2.23,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "vocabulary[4].headword",
+      "display_text": "university",
+      "expected_ipa": "/ˌju.nəˈvɝ.sə.ti/",
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English vocabulary headword",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 0.896,
+      "pcm_sha256": "5b686990ada4943a189b4e328fd9b82d481b8de4a868b2dd740427f710909e74",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23356,
+        "rms_amplitude": 5596.47,
+        "effective_sound_seconds": 0.84,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "vocabulary[4].collocation",
+      "display_text": "a famous university",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English vocabulary collocation",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 1.446,
+      "pcm_sha256": "fce314fd16e4e9feaa632240e83b5db81be32f7d9f8d59aa81d4aeb10e2b0fe3",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 22782,
+        "rms_amplitude": 5530.42,
+        "effective_sound_seconds": 1.4,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "vocabulary[4].derived_example_sentence",
+      "display_text": "They walked around two universities.",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English derived example sentence",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 2.133,
+      "pcm_sha256": "affdc1bef948b69303e1bb4013dabe62b5d6e0caf0f37021420777f44dcbb8cd",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 25139,
+        "rms_amplitude": 5834.54,
+        "effective_sound_seconds": 1.98,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "vocabulary[5].headword",
+      "display_text": "Toronto",
+      "expected_ipa": "/təˈrɑn.toʊ/",
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English vocabulary headword",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 0.705,
+      "pcm_sha256": "ecf525350dd3a65c10c19dac5361b2072166081cf0f5a4234a8b562219a56433",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 26881,
+        "rms_amplitude": 5632.04,
+        "effective_sound_seconds": 0.65,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "vocabulary[5].collocation",
+      "display_text": "the University of Toronto",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English vocabulary collocation",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 2.07,
+      "pcm_sha256": "8b005123c98647b1c21d1653ba551d232aad86b97d7172a490b7f9bd00bf3b5f",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 27531,
+        "rms_amplitude": 5566.38,
+        "effective_sound_seconds": 1.88,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "vocabulary[5].derived_example_sentence",
+      "display_text": "Toronto is a city in Canada.",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English derived example sentence",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 3,
+      "learner_response_repetitions": 3,
+      "duration_seconds_per_model": 2.341,
+      "pcm_sha256": "afaad5cb0a813062a64f59cb3701cb8c72e97cf9d4827b2914448e7a1a8720ab",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 26881,
+        "rms_amplitude": 5334.24,
+        "effective_sound_seconds": 2.05,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "grammar[1].examples[1]",
+      "display_text": "They climbed mountains and did sports.",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English grammar example",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 2.214,
+      "pcm_sha256": "e68f8cf9bc7e7e979ba634324e1b837e70fb46ee72c33f6734efaeba032eb0b4",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 24484,
+        "rms_amplitude": 5329.16,
+        "effective_sound_seconds": 1.98,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "grammar[1].examples[2]",
+      "display_text": "They sang, danced and told stories.",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English grammar example",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 2.542,
+      "pcm_sha256": "78b57dc37dba68b2f3dcff2ab0c16cc0860153dcf45618a04db98c12b91888d6",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23064,
+        "rms_amplitude": 4663.88,
+        "effective_sound_seconds": 2.1,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "grammar[1].examples[3]",
+      "display_text": "Mike flew back to Canada.",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English grammar example",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 2.141,
+      "pcm_sha256": "6e11b5d00106ecadc5b3b846e77f14c15cbd4063276ddd375ca0f081cb62d5d2",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23253,
+        "rms_amplitude": 4743.93,
+        "effective_sound_seconds": 1.63,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "grammar[2].examples[1]",
+      "display_text": "The camp was not far away from home, so they went there by bus.",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English grammar example",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 3.933,
+      "pcm_sha256": "8cbd73fd7701c376e167fee05a973e0745568ac7ffb4857740686f59f23a51e7",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 26587,
+        "rms_amplitude": 5143.03,
+        "effective_sound_seconds": 3.46,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "grammar[2].examples[2]",
+      "display_text": "It was sunny, so we played outside.",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English grammar example",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 2.411,
+      "pcm_sha256": "19b7fcdef6402754b022fd706eca9a300dcca84cf0e323cc09fab3dfe2595bbd",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 24497,
+        "rms_amplitude": 4797.53,
+        "effective_sound_seconds": 2.0,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "grammar[3].examples[1]",
+      "display_text": "They found it hard to say goodbye to one another.",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English grammar example",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 2.609,
+      "pcm_sha256": "27b2e0e16f71a6ca10d0601079e9c77bddd6d8cf32162a43f9f689dd29c5bcdc",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 27417,
+        "rms_amplitude": 5484.63,
+        "effective_sound_seconds": 2.53,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "grammar[3].examples[2]",
+      "display_text": "I find it hard to get up early.",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English grammar example",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 1.829,
+      "pcm_sha256": "a9db4832e60099955ddb18d58f5a24b613add738a7c5147c65dcb0e50bb4bdab",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 25212,
+        "rms_amplitude": 5216.55,
+        "effective_sound_seconds": 1.7,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[1].past[1]",
+      "display_text": "was",
+      "expected_ipa": "/wʌz/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/be",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.623,
+      "pcm_sha256": "1b2ce31f06c108bc59c638b423e2b488b40d623349cf0792a933397fdc5918be",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23001,
+        "rms_amplitude": 4536.17,
+        "effective_sound_seconds": 0.55,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[1].past[2]",
+      "display_text": "were",
+      "expected_ipa": "/wɝ/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/be",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.472,
+      "pcm_sha256": "c7404965b80bfeb4500292a553eff3d864ce6ec049b091e1a3c4cffd84d215c3",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 22648,
+        "rms_amplitude": 4677.36,
+        "effective_sound_seconds": 0.41,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[1].base",
+      "display_text": "be",
+      "expected_ipa": "/bi/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/be",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.395,
+      "pcm_sha256": "961d08cbc64cb5e36309e0df824d626a943d7bd58373accb2bb885f501633428",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 18788,
+        "rms_amplitude": 5171.08,
+        "effective_sound_seconds": 0.33,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[2].past[1]",
+      "display_text": "went",
+      "expected_ipa": "/wɛnt/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/go",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.453,
+      "pcm_sha256": "6a0dd2f314e7f9545e2fab4359f0835b0f5bad264880842fecee2924d3676b79",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 18668,
+        "rms_amplitude": 4963.76,
+        "effective_sound_seconds": 0.37,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[2].base",
+      "display_text": "go",
+      "expected_ipa": "/ɡoʊ/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/go",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.486,
+      "pcm_sha256": "8021e3cb791ba8bcecb7d95cb7a70fdb7b1ca1c5f13bd0b4a4b51e4ba056eed5",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 25704,
+        "rms_amplitude": 4807.93,
+        "effective_sound_seconds": 0.43,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[3].past[1]",
+      "display_text": "had",
+      "expected_ipa": "/hæd/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/have",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.509,
+      "pcm_sha256": "741d758249056af60bef1affa782a87d353882d39f48a513e5f2b7590ba7d25c",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 19403,
+        "rms_amplitude": 4196.7,
+        "effective_sound_seconds": 0.37,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[3].base",
+      "display_text": "have",
+      "expected_ipa": "/hæv/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/have",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.498,
+      "pcm_sha256": "78bc9702cc46dd035ca1650e298895d4c292be26fe228633e5631682142f7b18",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 19253,
+        "rms_amplitude": 4234.45,
+        "effective_sound_seconds": 0.36,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[4].past[1]",
+      "display_text": "climbed",
+      "expected_ipa": "/klaɪmd/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/climb",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.743,
+      "pcm_sha256": "129f30c562bc8c3762e2e382348c2da35b20310fd2399e4cdfd6e523fab60c36",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 24615,
+        "rms_amplitude": 4921.34,
+        "effective_sound_seconds": 0.63,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[4].base",
+      "display_text": "climb",
+      "expected_ipa": "/klaɪm/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/climb",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.731,
+      "pcm_sha256": "6db35b931e190377d2ef2612621949f2ccb04a3db8fbe75add1a44892f6d19a5",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 24615,
+        "rms_amplitude": 4866.41,
+        "effective_sound_seconds": 0.64,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[5].past[1]",
+      "display_text": "did",
+      "expected_ipa": "/dɪd/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/do",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.451,
+      "pcm_sha256": "0ac2bb2850e792afb291c86bcc15d800d52f2a3e534049fbf4eae38ec22d377a",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 19549,
+        "rms_amplitude": 4636.4,
+        "effective_sound_seconds": 0.35,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[5].base",
+      "display_text": "do",
+      "expected_ipa": "/du/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/do",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.451,
+      "pcm_sha256": "d73388e45656cae174a4383918dea5736eaa364e978e4be46b25a6a71f7e7bb8",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 17629,
+        "rms_amplitude": 4967.72,
+        "effective_sound_seconds": 0.4,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[1].past[1]",
+      "display_text": "sang",
+      "expected_ipa": "/sæŋ/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/sing",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.657,
+      "pcm_sha256": "6a62b0f62d81855e805f31dbc4d1edac74f9051e434c1cdc11d4a20a8ac72118",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 19250,
+        "rms_amplitude": 4349.3,
         "effective_sound_seconds": 0.58,
         "clipped_sample_count": 0,
         "checks": {
@@ -96,68 +1090,751 @@
         },
         "status": "passed"
       },
-      "checks": {
-        "expected_surface_recognized_twice": true,
-        "base_without_required_ending_not_recognized": true,
-        "suffix_joined_to_base_in_every_timeline_occurrence": true,
-        "no_isolated_apostrophe_tts_request": true
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[1].base",
+      "display_text": "sing",
+      "expected_ipa": "/sɪŋ/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/sing",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.552,
+      "pcm_sha256": "099a60a6992142fba76a9fc1bc5912a08da3ac598873b46fe7e88e2a6f3d074b",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 20095,
+        "rms_amplitude": 4080.09,
+        "effective_sound_seconds": 0.47,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
       },
       "status": "passed"
     },
     {
-      "surface": "Mike’s",
-      "base": "Mike",
-      "required_suffix_realization": "/s/",
-      "expected_ipa": "/maɪks/",
-      "actual_synthesis_text": "Mike's",
-      "authoritative_source_url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/possessive-s",
-      "accepted_asr_labels": [
-        "mike's"
-      ],
-      "rejected_asr_confusions": [
-        "mike"
-      ],
-      "recognized_words": [
-        "[unk]",
-        "mike's",
-        "mike's"
-      ],
-      "timeline_route_occurrences": [
-        {
-          "surface": "Mike’s",
-          "base_display": "Mike",
-          "synthesis_text": "Mike's",
-          "spoken_language": "en-US",
-          "suffix_attached_to_base_request": true,
-          "isolated_punctuation_tts_request": false,
-          "status": "passed",
-          "context": "think_share.pages[1].pairs[1].english"
-        },
-        {
-          "surface": "Mike’s",
-          "base_display": "Mike",
-          "synthesis_text": "Mike's",
-          "spoken_language": "en-US",
-          "suffix_attached_to_base_request": true,
-          "isolated_punctuation_tts_request": false,
-          "status": "passed",
-          "context": "think_share.pages[2].pairs[2].english"
-        },
-        {
-          "surface": "Mike’s",
-          "base_display": "Mike",
-          "synthesis_text": "Mike's",
-          "spoken_language": "en-US",
-          "suffix_attached_to_base_request": true,
-          "isolated_punctuation_tts_request": false,
-          "status": "passed",
-          "context": "retrieval_practice.checkpoints[4].question"
-        }
-      ],
-      "pcm_sha256": "0dbb1cadcd204945006fc0377f5181db575c31ad47078ad3b12edac3407d2a40",
+      "context": "tense_inventory.page[2].row[2].past[1]",
+      "display_text": "danced",
+      "expected_ipa": "/dænst/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/dance",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.591,
+      "pcm_sha256": "d168786d03a911d0b3ba1d847d649d22d1cd7631629225c61e690374e7ed4d99",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
       "final_pcm_metrics": {
-        "peak_amplitude": 23191,
-        "rms_amplitude": 4111.76,
+        "peak_amplitude": 19453,
+        "rms_amplitude": 3989.99,
+        "effective_sound_seconds": 0.47,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[2].base",
+      "display_text": "dance",
+      "expected_ipa": "/dæns/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/dance",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.648,
+      "pcm_sha256": "b81aec4bfcb9bd39bddb31df88c408b880478dc42ee3cb569804809506264f59",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 19113,
+        "rms_amplitude": 4084.02,
+        "effective_sound_seconds": 0.58,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[3].past[1]",
+      "display_text": "told",
+      "expected_ipa": "/toʊld/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/tell",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.592,
+      "pcm_sha256": "3fdba6f4da287aa9ba803bf081ec3990d987d8c30d5eded0474465a8c8b4f99f",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23002,
+        "rms_amplitude": 4140.79,
+        "effective_sound_seconds": 0.46,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[3].base",
+      "display_text": "tell",
+      "expected_ipa": "/tɛl/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/tell",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.522,
+      "pcm_sha256": "87525c4067d54b597497f8d5d66387be4057298411e3f113fe154be5e657a407",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23466,
+        "rms_amplitude": 4353.39,
+        "effective_sound_seconds": 0.44,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[4].past[1]",
+      "display_text": "enjoyed",
+      "expected_ipa": "/ɪnˈdʒɔɪd/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/enjoy",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.699,
+      "pcm_sha256": "4ebf8bb9537b51588218bd77d321dc47fa6af985c826316015367f125e561d97",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 21998,
+        "rms_amplitude": 5123.17,
+        "effective_sound_seconds": 0.61,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[4].base",
+      "display_text": "enjoy",
+      "expected_ipa": "/ɪnˈdʒɔɪ/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/enjoy",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.757,
+      "pcm_sha256": "54c9d52a05ac8aecf0cae1692c57350aa61eeb1b1c737bd04231c942679d82f9",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23555,
+        "rms_amplitude": 5549.59,
+        "effective_sound_seconds": 0.71,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[5].past[1]",
+      "display_text": "found",
+      "expected_ipa": "/faʊnd/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/find",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.634,
+      "pcm_sha256": "c391047d827685c79adfeee8d22bc479a67902150159b145e9b329bfc68187ea",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 22571,
+        "rms_amplitude": 4277.11,
+        "effective_sound_seconds": 0.49,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[5].base",
+      "display_text": "find",
+      "expected_ipa": "/faɪnd/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/find",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.692,
+      "pcm_sha256": "902f523df1c337aa03d67273ecad5b837aee05533879254fb036d67a94977bfe",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 25223,
+        "rms_amplitude": 4617.04,
+        "effective_sound_seconds": 0.54,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[1].past[1]",
+      "display_text": "flew",
+      "expected_ipa": "/flu/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/fly",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.541,
+      "pcm_sha256": "f419e4769eee99a10eafc10c2810029c12de25117ca97062cf9ed1ff85fb7e8b",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 18280,
+        "rms_amplitude": 3780.2,
+        "effective_sound_seconds": 0.41,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[1].base",
+      "display_text": "fly",
+      "expected_ipa": "/flaɪ/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/fly",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.703,
+      "pcm_sha256": "42fb08433a36274173035a299e4b6c2c00fbe8065d64cc4d5c7934ebe83b54e4",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 22842,
+        "rms_amplitude": 4373.89,
+        "effective_sound_seconds": 0.58,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[2].past[1]",
+      "display_text": "helped",
+      "expected_ipa": "/hɛlpt/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/help",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.537,
+      "pcm_sha256": "8b6d07490db9ac33412df1370f90c1984dea7879c1590406594e3d989824b527",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 22706,
+        "rms_amplitude": 3961.42,
+        "effective_sound_seconds": 0.33,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[2].base",
+      "display_text": "help",
+      "expected_ipa": "/hɛlp/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/help",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.544,
+      "pcm_sha256": "bab839ca79be8c43cb34990af881bef4f137224cf06b8e1e67de06d54fd5bc4d",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 22767,
+        "rms_amplitude": 4260.17,
+        "effective_sound_seconds": 0.39,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[3].past[1]",
+      "display_text": "worked",
+      "expected_ipa": "/wɝkt/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/work",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.5,
+      "pcm_sha256": "3eacc54bee64f88c52605896646dd11696f27ff0ae468be8dd697e0e79b00a2e",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 22554,
+        "rms_amplitude": 4060.65,
+        "effective_sound_seconds": 0.31,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[3].base",
+      "display_text": "work",
+      "expected_ipa": "/wɝk/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/work",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.53,
+      "pcm_sha256": "2520b5ec98b80c83503904afa6e64ca9a58e2bbded470d98f2ef9a5048dd8c98",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 22119,
+        "rms_amplitude": 4268.81,
+        "effective_sound_seconds": 0.37,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[4].past[1]",
+      "display_text": "walked",
+      "expected_ipa": "/wɔkt/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/walk",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.546,
+      "pcm_sha256": "d0b6bd6931db17f3fe65a17aab4fcf757ca5cf14d182503c1963c2c1969da07d",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23739,
+        "rms_amplitude": 4456.24,
+        "effective_sound_seconds": 0.36,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[4].base",
+      "display_text": "walk",
+      "expected_ipa": "/wɔk/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/walk",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.577,
+      "pcm_sha256": "e23092c6a9b694e4ec7e1f9b8348848bc6de60053c7458525ccc87035f0abb69",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23563,
+        "rms_amplitude": 4715.07,
+        "effective_sound_seconds": 0.42,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[5].past[1]",
+      "display_text": "visited",
+      "expected_ipa": "/ˈvɪz.ɪ.tɪd/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/visit",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.695,
+      "pcm_sha256": "ddbf912ef60992135bd6258a1a05d6dfb2ec95f5745c12361f4511623c49f52b",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 22051,
+        "rms_amplitude": 4537.55,
+        "effective_sound_seconds": 0.59,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[5].base",
+      "display_text": "visit",
+      "expected_ipa": "/ˈvɪz.ɪt/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/visit",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.614,
+      "pcm_sha256": "f72c90f0920113d77fc473b17aed444dff579fb334651ee6614c8688257e21c8",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 21237,
+        "rms_amplitude": 4125.57,
+        "effective_sound_seconds": 0.47,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[1].past[1]",
+      "display_text": "left",
+      "expected_ipa": "/lɛft/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/leave",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.49,
+      "pcm_sha256": "39e4a431d0914dfac06134b3f20228bb1b39d443bd01908e90bdbc6489a0ed63",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 22972,
+        "rms_amplitude": 4443.23,
+        "effective_sound_seconds": 0.35,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[1].base",
+      "display_text": "leave",
+      "expected_ipa": "/liv/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/leave",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.486,
+      "pcm_sha256": "f2656fd70c2c403319c8acbe35d0aa10692712131cb1cd4d09c02bdbe89eb374",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 18806,
+        "rms_amplitude": 4885.14,
+        "effective_sound_seconds": 0.39,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[2].past[1]",
+      "display_text": "watched",
+      "expected_ipa": "/wɑtʃt/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/watch",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.639,
+      "pcm_sha256": "8b9f16b46db67be26cfbb1a597ac764ace8e4e7a17e13239f80ff2c9865db78e",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23563,
+        "rms_amplitude": 4251.9,
+        "effective_sound_seconds": 0.47,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[2].base",
+      "display_text": "watch",
+      "expected_ipa": "/wɑtʃ/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/watch",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.67,
+      "pcm_sha256": "e27c714c0a8fc76019f8c85922f317c19e3da12e799fcad3bd43e059d4ed31d1",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23177,
+        "rms_amplitude": 4382.72,
+        "effective_sound_seconds": 0.54,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[3].past[1]",
+      "display_text": "travelled",
+      "expected_ipa": "/ˈtræv.əld/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/travel",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.686,
+      "pcm_sha256": "2c2c29b48909677181fb1265f2508d3e0317c1ed27ab4b511bd821517b41dd05",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 22094,
+        "rms_amplitude": 4369.41,
+        "effective_sound_seconds": 0.59,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[3].base",
+      "display_text": "travel",
+      "expected_ipa": "/ˈtræv.əl/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/travel",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.616,
+      "pcm_sha256": "41ca338a89b94e97c5ab70b41d40cad43309e6138848957d2121e0525d8113b7",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 21971,
+        "rms_amplitude": 4407.46,
+        "effective_sound_seconds": 0.56,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[4].past[1]",
+      "display_text": "ran",
+      "expected_ipa": "/ræn/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/run",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.514,
+      "pcm_sha256": "13a0d60bf5a2a8434eab3c4a7b9d32e527f232fcdc0aee00b8bdb762f2f528c2",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 19054,
+        "rms_amplitude": 4586.9,
         "effective_sound_seconds": 0.45,
         "clipped_sample_count": 0,
         "checks": {
@@ -167,48 +1844,56 @@
         },
         "status": "passed"
       },
-      "checks": {
-        "expected_surface_recognized_twice": true,
-        "base_without_required_ending_not_recognized": true,
-        "suffix_joined_to_base_in_every_timeline_occurrence": true,
-        "no_isolated_apostrophe_tts_request": true
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[4].base",
+      "display_text": "run",
+      "expected_ipa": "/rʌn/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/run",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.537,
+      "pcm_sha256": "bd34b5a4b121ffc2f64b057f91f8f5c74df1a337ba197fd558fbf6376c9169cb",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23927,
+        "rms_amplitude": 5025.94,
+        "effective_sound_seconds": 0.47,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
       },
       "status": "passed"
     },
     {
-      "surface": "group’s",
-      "base": "group",
-      "required_suffix_realization": "/s/",
-      "expected_ipa": "/ɡruːps/",
-      "actual_synthesis_text": "group's",
-      "authoritative_source_url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/possessive-s",
-      "accepted_asr_labels": [
-        "group's"
-      ],
-      "rejected_asr_confusions": [
-        "group"
-      ],
-      "recognized_words": [
-        "group's",
-        "group's"
-      ],
-      "timeline_route_occurrences": [
-        {
-          "surface": "group’s",
-          "base_display": "group",
-          "synthesis_text": "Make your group’s summer vacation album and share it in class.",
-          "spoken_language": "en-US",
-          "suffix_attached_to_base_request": true,
-          "isolated_punctuation_tts_request": false,
-          "context": "think_share.pages[5].pairs[2].english",
-          "status": "passed"
-        }
-      ],
-      "pcm_sha256": "89a65b0b315d7cb74fc14db57a316fad69564fc9c1a7fc88311960af6af617a7",
+      "context": "tense_inventory.page[4].row[5].past[1]",
+      "display_text": "played",
+      "expected_ipa": "/pleɪd/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/play",
+      "synthesis_route": "General American English lesson tense form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.524,
+      "pcm_sha256": "2819bd4d7b5310dda3043dffadccecadc7a5b4a52d69c46c2386aa81357f876f",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
       "final_pcm_metrics": {
-        "peak_amplitude": 17245,
-        "rms_amplitude": 4203.35,
-        "effective_sound_seconds": 0.53,
+        "peak_amplitude": 20294,
+        "rms_amplitude": 4141.91,
+        "effective_sound_seconds": 0.4,
         "clipped_sample_count": 0,
         "checks": {
           "not_silent": true,
@@ -217,38 +1902,27 @@
         },
         "status": "passed"
       },
-      "checks": {
-        "expected_surface_recognized_twice": true,
-        "base_without_required_ending_not_recognized": true,
-        "suffix_joined_to_base_in_every_timeline_occurrence": true,
-        "no_isolated_apostrophe_tts_request": true
-      },
       "status": "passed"
-    }
-  ],
-  "mixed_name_english_components": [
+    },
     {
-      "surface": "Hulunbuir Grassland",
-      "component": "Grassland",
-      "required_language": "en-US",
-      "expected_ipa": "/ˈɡræs.lænd/",
-      "authoritative_source_url": "https://dictionary.cambridge.org/us/pronunciation/english/grassland",
-      "accepted_asr_labels": [
-        "grassland"
-      ],
-      "rejected_asr_confusions": [
-        "grass",
-        "land"
-      ],
-      "recognized_words": [
-        "grassland",
-        "grassland"
-      ],
-      "pcm_sha256": "8abd08af9f6a69f3784191aeced0f932eb4fd4bd63ac47050c86ee2ad7366eee",
+      "context": "tense_inventory.page[4].row[5].base",
+      "display_text": "play",
+      "expected_ipa": "/pleɪ/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/play",
+      "synthesis_route": "General American English lesson base form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 112,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.582,
+      "pcm_sha256": "bd4b416287f67f2bab07eabcdf656de338d0a4816d4735ae3562ce94b716f0a7",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
       "final_pcm_metrics": {
-        "peak_amplitude": 23784,
-        "rms_amplitude": 4842.02,
-        "effective_sound_seconds": 0.74,
+        "peak_amplitude": 21026,
+        "rms_amplitude": 4581.08,
+        "effective_sound_seconds": 0.51,
         "clipped_sample_count": 0,
         "checks": {
           "not_silent": true,
@@ -257,16 +1931,248 @@
         },
         "status": "passed"
       },
-      "checks": {
-        "expected_surface_recognized_twice": true,
-        "base_without_required_ending_not_recognized": true,
-        "component_routed_as_en_US": true
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.did_rule.examples[1]",
+      "display_text": "Where did you go?",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English did-plus-base example",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 1.124,
+      "pcm_sha256": "fba3b86175a9207d97b81b85176e1c85045f228277807d40b138328a47492ab7",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 24697,
+        "rms_amplitude": 5296.22,
+        "effective_sound_seconds": 1.07,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.did_rule.examples[2]",
+      "display_text": "What did Sara do?",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English did-plus-base example",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 1.728,
+      "pcm_sha256": "598e847225f70d3a11e8b393e5eb4d7fcbe41bfee8eafb99ff4436fbbcf8402b",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 24703,
+        "rms_amplitude": 4892.77,
+        "effective_sound_seconds": 1.38,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.did_rule.examples[3]",
+      "display_text": "How did Mike get there?",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English did-plus-base example",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 1.926,
+      "pcm_sha256": "8b280ea303c244ddfa65d6c66336c3695b35c7c6ef55d1bc4c4c00367ddbf6cd",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23568,
+        "rms_amplitude": 4670.91,
+        "effective_sound_seconds": 1.49,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.other_tenses[1]",
+      "display_text": "will travel",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English contrasted future form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.811,
+      "pcm_sha256": "9c6aedf9ad5d95556b00dfcff575bec1d32a9eaa8b2bfdf769f06d2c277c6eb3",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 23284,
+        "rms_amplitude": 4555.04,
+        "effective_sound_seconds": 0.71,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.other_tenses[2]",
+      "display_text": "will remember",
+      "expected_ipa": null,
+      "authoritative_source_url": null,
+      "synthesis_route": "General American English contrasted future form",
+      "voice": "Samantha",
+      "voice_variety": "General American",
+      "rate_words_per_minute": 150,
+      "teacher_model_repetitions": 1,
+      "learner_response_repetitions": 0,
+      "duration_seconds_per_model": 0.858,
+      "pcm_sha256": "2ad428e45160a2f222247aa5221d9b6f7d49b8ce6b61c60d725f5fa6094527b8",
+      "raw_ipa_sent_to_ordinary_tts": false,
+      "english_embedded_in_mandarin_tts": false,
+      "final_pcm_metrics": {
+        "peak_amplitude": 21901,
+        "rms_amplitude": 6236.72,
+        "effective_sound_seconds": 0.79,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
       },
       "status": "passed"
     }
   ],
-  "raw_apostrophe_only_tts_request_count": 0,
-  "mixed_english_component_translated_to_chinese_count": 0,
-  "network_audio_upload": false,
+  "self_correction_offline_backcheck": {
+    "policy_version": "self-correction-final-pcm-offline-backcheck-v1",
+    "item_count": 3,
+    "raw_ipa_sent_to_ordinary_tts": false,
+    "network_audio_upload": false,
+    "items": [
+      {
+        "target": "worked",
+        "expected_ipa": "/wɝkt/",
+        "authoritative_source_url": "https://www.merriam-webster.com/dictionary/worked",
+        "accepted_asr_labels": [
+          "worked"
+        ],
+        "rejected_asr_confusions": [
+          "walk",
+          "walked",
+          "word",
+          "work"
+        ],
+        "recognized_words": [
+          "worked",
+          "worked"
+        ],
+        "rejected_confusion_hits": [],
+        "pcm_sha256": "2733dd185c83b9a515e295428ef38cc523774a6c8cfa5025572878a4662e366a",
+        "network_audio_upload": false,
+        "checks": {
+          "target_recognized_twice": true,
+          "no_rejected_confusion": true
+        },
+        "status": "passed"
+      },
+      {
+        "target": "university",
+        "expected_ipa": "/ˌju.nəˈvɝ.sə.ti/",
+        "authoritative_source_url": "https://dictionary.cambridge.org/pronunciation/english/university",
+        "accepted_asr_labels": [
+          "university"
+        ],
+        "rejected_asr_confusions": [
+          "diversity",
+          "universe",
+          "universities"
+        ],
+        "recognized_words": [
+          "[unk]",
+          "university",
+          "university"
+        ],
+        "rejected_confusion_hits": [],
+        "pcm_sha256": "9c0f3dde7cebacd4ca55c2d17d89f231eb0d100da3afc0d36ad7fa8d882b9e44",
+        "network_audio_upload": false,
+        "checks": {
+          "target_recognized_twice": true,
+          "no_rejected_confusion": true
+        },
+        "status": "passed"
+      },
+      {
+        "target": "Canadian",
+        "expected_ipa": "/kəˈneɪ.di.ən/",
+        "authoritative_source_url": "https://dictionary.cambridge.org/us/pronunciation/english/canadian",
+        "accepted_asr_labels": [
+          "canadian"
+        ],
+        "rejected_asr_confusions": [
+          "canada",
+          "candidate",
+          "canned",
+          "canyon"
+        ],
+        "recognized_words": [
+          "canadian",
+          "canadian"
+        ],
+        "rejected_confusion_hits": [],
+        "pcm_sha256": "427dda4d6baa83a27fd4daa7f9a993b31809b360f69846c12516c51a3e308314",
+        "network_audio_upload": false,
+        "checks": {
+          "target_recognized_twice": true,
+          "no_rejected_confusion": true
+        },
+        "status": "passed"
+      }
+    ],
+    "status": "passed"
+  },
+  "phonics_linked_audits": {
+    "sound_audit_file": "自然拼读组合音审计.json",
+    "timing_audit_file": "自然拼读节奏审计.json",
+    "lexical_backcheck_file": "自然拼读权威整词反查审计.json",
+    "isolated_or_lexical_sound_count": 5,
+    "timing_item_count": 3,
+    "status": "passed"
+  },
   "status": "passed"
 }

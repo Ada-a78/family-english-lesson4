@@ -1,51 +1,1203 @@
 {
-  "policy_version": "lesson-focus-actual-audio-offline-backcheck-v2",
-  "targets": {
-    "work": {
-      "expected_ipa": "/wɝːk/"
-    },
-    "worked": {
-      "expected_ipa": "/wɝːkt/"
-    }
-  },
-  "actual_synthesis_policy": "plain reviewed English lexical item; never whole-word forced IPA",
-  "voices_by_target": {
-    "work": "Samantha",
-    "worked": "Samantha"
-  },
-  "sequence_sent_to_offline_asr": [
-    "work",
-    "worked",
-    "work",
+  "policy_version": "lesson-focus-inflection-complete-map-v1",
+  "focus": "一般过去时",
+  "scope": "本课正文、问答、教材活动和教材示范中实际出现的全部过去式",
+  "row_count": 20,
+  "lesson_past_surfaces": [
+    "climbed",
+    "danced",
+    "did",
+    "enjoyed",
+    "flew",
+    "found",
+    "had",
+    "helped",
+    "left",
+    "played",
+    "ran",
+    "sang",
+    "told",
+    "travelled",
+    "visited",
+    "walked",
+    "was",
+    "watched",
+    "went",
+    "were",
     "worked"
   ],
-  "accepted_asr_labels": {
-    "work": [
-      "work"
-    ],
-    "worked": [
-      "worked"
+  "rows": [
+    {
+      "base": "be",
+      "base_ipa": "/bi/",
+      "past": "was / were",
+      "past_forms": [
+        {
+          "word": "was",
+          "ipa": "/wʌz/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        },
+        {
+          "word": "were",
+          "ipa": "/wɝ/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "是；处于",
+      "change_type": "不规则",
+      "source_url": "https://www.dictionary.com/browse/be",
+      "occurrences": [
+        "was",
+        "were"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "go",
+      "base_ipa": "/ɡoʊ/",
+      "past": "went",
+      "past_forms": [
+        {
+          "word": "went",
+          "ipa": "/wɛnt/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "去",
+      "change_type": "不规则",
+      "source_url": "https://www.dictionary.com/browse/go",
+      "occurrences": [
+        "went"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "have",
+      "base_ipa": "/hæv/",
+      "past": "had",
+      "past_forms": [
+        {
+          "word": "had",
+          "ipa": "/hæd/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "有；度过",
+      "change_type": "不规则",
+      "source_url": "https://www.dictionary.com/browse/have",
+      "occurrences": [
+        "had"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "climb",
+      "base_ipa": "/klaɪm/",
+      "past": "climbed",
+      "past_forms": [
+        {
+          "word": "climbed",
+          "ipa": "/klaɪmd/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "爬；攀登",
+      "change_type": "规则变化",
+      "source_url": "https://www.dictionary.com/browse/climb",
+      "occurrences": [
+        "climbed"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "do",
+      "base_ipa": "/du/",
+      "past": "did",
+      "past_forms": [
+        {
+          "word": "did",
+          "ipa": "/dɪd/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "做",
+      "change_type": "不规则",
+      "source_url": "https://www.dictionary.com/browse/do",
+      "occurrences": [
+        "did"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "sing",
+      "base_ipa": "/sɪŋ/",
+      "past": "sang",
+      "past_forms": [
+        {
+          "word": "sang",
+          "ipa": "/sæŋ/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "唱歌",
+      "change_type": "不规则",
+      "source_url": "https://www.dictionary.com/browse/sing",
+      "occurrences": [
+        "sang"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "dance",
+      "base_ipa": "/dæns/",
+      "past": "danced",
+      "past_forms": [
+        {
+          "word": "danced",
+          "ipa": "/dænst/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "跳舞",
+      "change_type": "规则变化",
+      "source_url": "https://www.dictionary.com/browse/dance",
+      "occurrences": [
+        "danced"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "tell",
+      "base_ipa": "/tɛl/",
+      "past": "told",
+      "past_forms": [
+        {
+          "word": "told",
+          "ipa": "/toʊld/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "讲；讲述",
+      "change_type": "不规则",
+      "source_url": "https://www.dictionary.com/browse/tell",
+      "occurrences": [
+        "told"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "enjoy",
+      "base_ipa": "/ɪnˈdʒɔɪ/",
+      "past": "enjoyed",
+      "past_forms": [
+        {
+          "word": "enjoyed",
+          "ipa": "/ɪnˈdʒɔɪd/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "享受；喜欢",
+      "change_type": "规则变化",
+      "source_url": "https://www.dictionary.com/browse/enjoy",
+      "occurrences": [
+        "enjoyed"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "find",
+      "base_ipa": "/faɪnd/",
+      "past": "found",
+      "past_forms": [
+        {
+          "word": "found",
+          "ipa": "/faʊnd/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "发现；觉得",
+      "change_type": "不规则",
+      "source_url": "https://www.dictionary.com/browse/find",
+      "occurrences": [
+        "found"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "fly",
+      "base_ipa": "/flaɪ/",
+      "past": "flew",
+      "past_forms": [
+        {
+          "word": "flew",
+          "ipa": "/flu/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "飞",
+      "change_type": "不规则",
+      "source_url": "https://www.dictionary.com/browse/fly",
+      "occurrences": [
+        "flew"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "help",
+      "base_ipa": "/hɛlp/",
+      "past": "helped",
+      "past_forms": [
+        {
+          "word": "helped",
+          "ipa": "/hɛlpt/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "帮助",
+      "change_type": "规则变化",
+      "source_url": "https://www.dictionary.com/browse/help",
+      "occurrences": [
+        "helped"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "work",
+      "base_ipa": "/wɝk/",
+      "past": "worked",
+      "past_forms": [
+        {
+          "word": "worked",
+          "ipa": "/wɝkt/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "工作；担任",
+      "change_type": "规则变化",
+      "source_url": "https://www.dictionary.com/browse/work",
+      "occurrences": [
+        "worked"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "walk",
+      "base_ipa": "/wɔk/",
+      "past": "walked",
+      "past_forms": [
+        {
+          "word": "walked",
+          "ipa": "/wɔkt/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "走；步行",
+      "change_type": "规则变化",
+      "source_url": "https://www.dictionary.com/browse/walk",
+      "occurrences": [
+        "walked"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "visit",
+      "base_ipa": "/ˈvɪz.ɪt/",
+      "past": "visited",
+      "past_forms": [
+        {
+          "word": "visited",
+          "ipa": "/ˈvɪz.ɪ.tɪd/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "参观；拜访",
+      "change_type": "规则变化",
+      "source_url": "https://www.dictionary.com/browse/visit",
+      "occurrences": [
+        "visited"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "leave",
+      "base_ipa": "/liv/",
+      "past": "left",
+      "past_forms": [
+        {
+          "word": "left",
+          "ipa": "/lɛft/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "离开",
+      "change_type": "不规则",
+      "source_url": "https://www.dictionary.com/browse/leave",
+      "occurrences": [
+        "left"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "watch",
+      "base_ipa": "/wɑtʃ/",
+      "past": "watched",
+      "past_forms": [
+        {
+          "word": "watched",
+          "ipa": "/wɑtʃt/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "观看",
+      "change_type": "规则变化",
+      "source_url": "https://www.dictionary.com/browse/watch",
+      "occurrences": [
+        "watched"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "travel",
+      "base_ipa": "/ˈtræv.əl/",
+      "past": "travelled",
+      "past_forms": [
+        {
+          "word": "travelled",
+          "ipa": "/ˈtræv.əld/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "旅行",
+      "change_type": "规则变化",
+      "source_url": "https://www.dictionary.com/browse/travel",
+      "occurrences": [
+        "travelled"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "run",
+      "base_ipa": "/rʌn/",
+      "past": "ran",
+      "past_forms": [
+        {
+          "word": "ran",
+          "ipa": "/ræn/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "跑",
+      "change_type": "不规则",
+      "source_url": "https://www.dictionary.com/browse/run",
+      "occurrences": [
+        "ran"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    },
+    {
+      "base": "play",
+      "base_ipa": "/pleɪ/",
+      "past": "played",
+      "past_forms": [
+        {
+          "word": "played",
+          "ipa": "/pleɪd/",
+          "teacher_model_repetitions": 1,
+          "audio_covered": true
+        }
+      ],
+      "meaning_cn": "玩；进行（活动）",
+      "change_type": "规则变化",
+      "source_url": "https://www.dictionary.com/browse/play",
+      "occurrences": [
+        "played"
+      ],
+      "base_audio_covered": true,
+      "chinese_meaning_audio_covered": true,
+      "visible_spoken_alignment": "exact",
+      "status": "passed"
+    }
+  ],
+  "did_plus_base_rule": {
+    "title": "疑问句中 did 后面必须用动词原形",
+    "explanation_cn": "did 已经表示过去，所以后面的主要动词回到原形。",
+    "examples": [
+      [
+        "Where did you go?",
+        "did + go，不能说 did went。"
+      ],
+      [
+        "What did Sara do?",
+        "did + do，不能说 did did。"
+      ],
+      [
+        "How did Mike get there?",
+        "did + get，不能说 did got。"
+      ]
     ]
   },
-  "recognized_words": [
-    "work",
-    "worked",
-    "work",
-    "worked"
+  "other_tenses": [
+    {
+      "surface": "will travel",
+      "label": "一般将来时",
+      "pattern": "will + 动词原形",
+      "meaning_cn": "将要旅行"
+    },
+    {
+      "surface": "will remember",
+      "label": "一般将来时",
+      "pattern": "will + 动词原形",
+      "meaning_cn": "将会记住"
+    }
   ],
+  "actual_dictionary_calibrated_audio": [
+    {
+      "context": "tense_inventory.page[1].row[1].base",
+      "display_text": "be",
+      "actual_synthesis_text": "be",
+      "expected_ipa": "/bi/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/be",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.395,
+      "peak_amplitude": 18788,
+      "pcm_sha256": "961d08cbc64cb5e36309e0df824d626a943d7bd58373accb2bb885f501633428",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[1].past[1]",
+      "display_text": "was",
+      "actual_synthesis_text": "was",
+      "expected_ipa": "/wʌz/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/be",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.623,
+      "peak_amplitude": 23001,
+      "pcm_sha256": "1b2ce31f06c108bc59c638b423e2b488b40d623349cf0792a933397fdc5918be",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[1].past[2]",
+      "display_text": "were",
+      "actual_synthesis_text": "were",
+      "expected_ipa": "/wɝ/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/be",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.472,
+      "peak_amplitude": 22648,
+      "pcm_sha256": "c7404965b80bfeb4500292a553eff3d864ce6ec049b091e1a3c4cffd84d215c3",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[2].base",
+      "display_text": "go",
+      "actual_synthesis_text": "go",
+      "expected_ipa": "/ɡoʊ/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/go",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.486,
+      "peak_amplitude": 25704,
+      "pcm_sha256": "8021e3cb791ba8bcecb7d95cb7a70fdb7b1ca1c5f13bd0b4a4b51e4ba056eed5",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[2].past[1]",
+      "display_text": "went",
+      "actual_synthesis_text": "went",
+      "expected_ipa": "/wɛnt/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/go",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 150,
+      "duration_seconds": 0.453,
+      "peak_amplitude": 18668,
+      "pcm_sha256": "6a0dd2f314e7f9545e2fab4359f0835b0f5bad264880842fecee2924d3676b79",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[3].base",
+      "display_text": "have",
+      "actual_synthesis_text": "have",
+      "expected_ipa": "/hæv/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/have",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.498,
+      "peak_amplitude": 19253,
+      "pcm_sha256": "78bc9702cc46dd035ca1650e298895d4c292be26fe228633e5631682142f7b18",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[3].past[1]",
+      "display_text": "had",
+      "actual_synthesis_text": "had",
+      "expected_ipa": "/hæd/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/have",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.509,
+      "peak_amplitude": 19403,
+      "pcm_sha256": "741d758249056af60bef1affa782a87d353882d39f48a513e5f2b7590ba7d25c",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[4].base",
+      "display_text": "climb",
+      "actual_synthesis_text": "climb",
+      "expected_ipa": "/klaɪm/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/climb",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.731,
+      "peak_amplitude": 24615,
+      "pcm_sha256": "6db35b931e190377d2ef2612621949f2ccb04a3db8fbe75add1a44892f6d19a5",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[4].past[1]",
+      "display_text": "climbed",
+      "actual_synthesis_text": "climbed",
+      "expected_ipa": "/klaɪmd/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/climb",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.743,
+      "peak_amplitude": 24615,
+      "pcm_sha256": "129f30c562bc8c3762e2e382348c2da35b20310fd2399e4cdfd6e523fab60c36",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[5].base",
+      "display_text": "do",
+      "actual_synthesis_text": "do",
+      "expected_ipa": "/du/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/do",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.451,
+      "peak_amplitude": 17629,
+      "pcm_sha256": "d73388e45656cae174a4383918dea5736eaa364e978e4be46b25a6a71f7e7bb8",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[1].row[5].past[1]",
+      "display_text": "did",
+      "actual_synthesis_text": "did",
+      "expected_ipa": "/dɪd/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/do",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.451,
+      "peak_amplitude": 19549,
+      "pcm_sha256": "0ac2bb2850e792afb291c86bcc15d800d52f2a3e534049fbf4eae38ec22d377a",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[1].base",
+      "display_text": "sing",
+      "actual_synthesis_text": "sing",
+      "expected_ipa": "/sɪŋ/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/sing",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.552,
+      "peak_amplitude": 20095,
+      "pcm_sha256": "099a60a6992142fba76a9fc1bc5912a08da3ac598873b46fe7e88e2a6f3d074b",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[1].past[1]",
+      "display_text": "sang",
+      "actual_synthesis_text": "sang",
+      "expected_ipa": "/sæŋ/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/sing",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.657,
+      "peak_amplitude": 19250,
+      "pcm_sha256": "6a62b0f62d81855e805f31dbc4d1edac74f9051e434c1cdc11d4a20a8ac72118",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[2].base",
+      "display_text": "dance",
+      "actual_synthesis_text": "dance",
+      "expected_ipa": "/dæns/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/dance",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.648,
+      "peak_amplitude": 19113,
+      "pcm_sha256": "b81aec4bfcb9bd39bddb31df88c408b880478dc42ee3cb569804809506264f59",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[2].past[1]",
+      "display_text": "danced",
+      "actual_synthesis_text": "danced",
+      "expected_ipa": "/dænst/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/dance",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 150,
+      "duration_seconds": 0.591,
+      "peak_amplitude": 19453,
+      "pcm_sha256": "d168786d03a911d0b3ba1d847d649d22d1cd7631629225c61e690374e7ed4d99",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[3].base",
+      "display_text": "tell",
+      "actual_synthesis_text": "tell",
+      "expected_ipa": "/tɛl/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/tell",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.522,
+      "peak_amplitude": 23466,
+      "pcm_sha256": "87525c4067d54b597497f8d5d66387be4057298411e3f113fe154be5e657a407",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[3].past[1]",
+      "display_text": "told",
+      "actual_synthesis_text": "told",
+      "expected_ipa": "/toʊld/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/tell",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.592,
+      "peak_amplitude": 23002,
+      "pcm_sha256": "3fdba6f4da287aa9ba803bf081ec3990d987d8c30d5eded0474465a8c8b4f99f",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[4].base",
+      "display_text": "enjoy",
+      "actual_synthesis_text": "enjoy",
+      "expected_ipa": "/ɪnˈdʒɔɪ/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/enjoy",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.757,
+      "peak_amplitude": 23555,
+      "pcm_sha256": "54c9d52a05ac8aecf0cae1692c57350aa61eeb1b1c737bd04231c942679d82f9",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[4].past[1]",
+      "display_text": "enjoyed",
+      "actual_synthesis_text": "enjoyed",
+      "expected_ipa": "/ɪnˈdʒɔɪd/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/enjoy",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.699,
+      "peak_amplitude": 21998,
+      "pcm_sha256": "4ebf8bb9537b51588218bd77d321dc47fa6af985c826316015367f125e561d97",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[5].base",
+      "display_text": "find",
+      "actual_synthesis_text": "find",
+      "expected_ipa": "/faɪnd/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/find",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.692,
+      "peak_amplitude": 25223,
+      "pcm_sha256": "902f523df1c337aa03d67273ecad5b837aee05533879254fb036d67a94977bfe",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[2].row[5].past[1]",
+      "display_text": "found",
+      "actual_synthesis_text": "found",
+      "expected_ipa": "/faʊnd/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/find",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.634,
+      "peak_amplitude": 22571,
+      "pcm_sha256": "c391047d827685c79adfeee8d22bc479a67902150159b145e9b329bfc68187ea",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[1].base",
+      "display_text": "fly",
+      "actual_synthesis_text": "fly",
+      "expected_ipa": "/flaɪ/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/fly",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.703,
+      "peak_amplitude": 22842,
+      "pcm_sha256": "42fb08433a36274173035a299e4b6c2c00fbe8065d64cc4d5c7934ebe83b54e4",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[1].past[1]",
+      "display_text": "flew",
+      "actual_synthesis_text": "flew",
+      "expected_ipa": "/flu/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/fly",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.541,
+      "peak_amplitude": 18280,
+      "pcm_sha256": "f419e4769eee99a10eafc10c2810029c12de25117ca97062cf9ed1ff85fb7e8b",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[2].base",
+      "display_text": "help",
+      "actual_synthesis_text": "help",
+      "expected_ipa": "/hɛlp/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/help",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.544,
+      "peak_amplitude": 22767,
+      "pcm_sha256": "bab839ca79be8c43cb34990af881bef4f137224cf06b8e1e67de06d54fd5bc4d",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[2].past[1]",
+      "display_text": "helped",
+      "actual_synthesis_text": "helped",
+      "expected_ipa": "/hɛlpt/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/help",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 150,
+      "duration_seconds": 0.537,
+      "peak_amplitude": 22706,
+      "pcm_sha256": "8b6d07490db9ac33412df1370f90c1984dea7879c1590406594e3d989824b527",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[3].base",
+      "display_text": "work",
+      "actual_synthesis_text": "work",
+      "expected_ipa": "/wɝk/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/work",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.53,
+      "peak_amplitude": 22119,
+      "pcm_sha256": "2520b5ec98b80c83503904afa6e64ca9a58e2bbded470d98f2ef9a5048dd8c98",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[3].past[1]",
+      "display_text": "worked",
+      "actual_synthesis_text": "worked",
+      "expected_ipa": "/wɝkt/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/work",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 150,
+      "duration_seconds": 0.5,
+      "peak_amplitude": 22554,
+      "pcm_sha256": "3eacc54bee64f88c52605896646dd11696f27ff0ae468be8dd697e0e79b00a2e",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[4].base",
+      "display_text": "walk",
+      "actual_synthesis_text": "walk",
+      "expected_ipa": "/wɔk/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/walk",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.577,
+      "peak_amplitude": 23563,
+      "pcm_sha256": "e23092c6a9b694e4ec7e1f9b8348848bc6de60053c7458525ccc87035f0abb69",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[4].past[1]",
+      "display_text": "walked",
+      "actual_synthesis_text": "walked",
+      "expected_ipa": "/wɔkt/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/walk",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 150,
+      "duration_seconds": 0.546,
+      "peak_amplitude": 23739,
+      "pcm_sha256": "d0b6bd6931db17f3fe65a17aab4fcf757ca5cf14d182503c1963c2c1969da07d",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[5].base",
+      "display_text": "visit",
+      "actual_synthesis_text": "visit",
+      "expected_ipa": "/ˈvɪz.ɪt/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/visit",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.614,
+      "peak_amplitude": 21237,
+      "pcm_sha256": "f72c90f0920113d77fc473b17aed444dff579fb334651ee6614c8688257e21c8",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[3].row[5].past[1]",
+      "display_text": "visited",
+      "actual_synthesis_text": "visited",
+      "expected_ipa": "/ˈvɪz.ɪ.tɪd/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/visit",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.695,
+      "peak_amplitude": 22051,
+      "pcm_sha256": "ddbf912ef60992135bd6258a1a05d6dfb2ec95f5745c12361f4511623c49f52b",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[1].base",
+      "display_text": "leave",
+      "actual_synthesis_text": "leave",
+      "expected_ipa": "/liv/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/leave",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.486,
+      "peak_amplitude": 18806,
+      "pcm_sha256": "f2656fd70c2c403319c8acbe35d0aa10692712131cb1cd4d09c02bdbe89eb374",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[1].past[1]",
+      "display_text": "left",
+      "actual_synthesis_text": "left",
+      "expected_ipa": "/lɛft/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/leave",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 150,
+      "duration_seconds": 0.49,
+      "peak_amplitude": 22972,
+      "pcm_sha256": "39e4a431d0914dfac06134b3f20228bb1b39d443bd01908e90bdbc6489a0ed63",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[2].base",
+      "display_text": "watch",
+      "actual_synthesis_text": "watch",
+      "expected_ipa": "/wɑtʃ/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/watch",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.67,
+      "peak_amplitude": 23177,
+      "pcm_sha256": "e27c714c0a8fc76019f8c85922f317c19e3da12e799fcad3bd43e059d4ed31d1",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[2].past[1]",
+      "display_text": "watched",
+      "actual_synthesis_text": "watched",
+      "expected_ipa": "/wɑtʃt/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/watch",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 150,
+      "duration_seconds": 0.639,
+      "peak_amplitude": 23563,
+      "pcm_sha256": "8b9f16b46db67be26cfbb1a597ac764ace8e4e7a17e13239f80ff2c9865db78e",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[3].base",
+      "display_text": "travel",
+      "actual_synthesis_text": "travel",
+      "expected_ipa": "/ˈtræv.əl/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/travel",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.616,
+      "peak_amplitude": 21971,
+      "pcm_sha256": "41ca338a89b94e97c5ab70b41d40cad43309e6138848957d2121e0525d8113b7",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[3].past[1]",
+      "display_text": "travelled",
+      "actual_synthesis_text": "travelled",
+      "expected_ipa": "/ˈtræv.əld/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/travel",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.686,
+      "peak_amplitude": 22094,
+      "pcm_sha256": "2c2c29b48909677181fb1265f2508d3e0317c1ed27ab4b511bd821517b41dd05",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[4].base",
+      "display_text": "run",
+      "actual_synthesis_text": "run",
+      "expected_ipa": "/rʌn/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/run",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.537,
+      "peak_amplitude": 23927,
+      "pcm_sha256": "bd34b5a4b121ffc2f64b057f91f8f5c74df1a337ba197fd558fbf6376c9169cb",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[4].past[1]",
+      "display_text": "ran",
+      "actual_synthesis_text": "ran",
+      "expected_ipa": "/ræn/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/run",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.514,
+      "peak_amplitude": 19054,
+      "pcm_sha256": "13a0d60bf5a2a8434eab3c4a7b9d32e527f232fcdc0aee00b8bdb762f2f528c2",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[5].base",
+      "display_text": "play",
+      "actual_synthesis_text": "play",
+      "expected_ipa": "/pleɪ/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/play",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.582,
+      "peak_amplitude": 21026,
+      "pcm_sha256": "bd4b416287f67f2bab07eabcdf656de338d0a4816d4735ae3562ce94b716f0a7",
+      "status": "passed"
+    },
+    {
+      "context": "tense_inventory.page[4].row[5].past[1]",
+      "display_text": "played",
+      "actual_synthesis_text": "played",
+      "expected_ipa": "/pleɪd/",
+      "authoritative_source_url": "https://www.dictionary.com/browse/play",
+      "voice": "Samantha",
+      "voice_identifier": "com.apple.voice.compact.en-US.Samantha",
+      "synthesis_api": "macOS say plain lexical item",
+      "whole_word_ipa_override_used": false,
+      "rate_words_per_minute": 112,
+      "duration_seconds": 0.524,
+      "peak_amplitude": 20294,
+      "pcm_sha256": "2819bd4d7b5310dda3043dffadccecadc7a5b4a52d69c46c2386aa81357f876f",
+      "status": "passed"
+    }
+  ],
+  "actual_audio_synthesis_count": 41,
+  "raw_ipa_sent_to_ordinary_tts": false,
   "checks": {
-    "work_twice": true,
-    "worked_twice": true,
-    "no_rejected_confusion": true
+    "every_base_has_past_mapping": true,
+    "every_row_has_chinese_meaning": true,
+    "every_visible_base_has_audio": true,
+    "every_visible_past_has_audio": true,
+    "every_chinese_meaning_has_audio": true,
+    "displayed_and_spoken_rows_align": true,
+    "lesson_past_surface_coverage_complete": true,
+    "did_plus_base_rule_present": true,
+    "other_tenses_separated": true,
+    "no_raw_ipa_sent_to_ordinary_tts": true
   },
-  "rejected_confusions": [
-    "wok",
-    "wood",
-    "word",
-    "worm",
-    "would"
-  ],
-  "network_audio_upload": false,
-  "audio_saved_for_parent_spot_check": "发音校准/work-worked-交付前发音校准.m4a",
   "status": "passed"
 }
