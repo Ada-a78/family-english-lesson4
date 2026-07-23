@@ -875,22 +875,32 @@
       "text": "Do you know anything about Sara’s and Mike’s summer vacation?",
       "matches": [
         {
-          "matched_form": "Sara",
+          "matched_form": "Sara’s",
           "display": "Sara",
           "spoken_text": "Sara",
           "spoken_language": "en-US",
           "origin_language": "en-US",
           "verification_status": "verified",
-          "category": "person"
+          "category": "person",
+          "possessive_suffix": {
+            "display": "’s",
+            "attached_to_base_request": true,
+            "spoken_language": "en-US"
+          }
         },
         {
-          "matched_form": "Mike",
+          "matched_form": "Mike’s",
           "display": "Mike",
           "spoken_text": "Mike",
           "spoken_language": "en-US",
           "origin_language": "en-US",
           "verification_status": "verified",
-          "category": "person"
+          "category": "person",
+          "possessive_suffix": {
+            "display": "’s",
+            "attached_to_base_request": true,
+            "spoken_language": "en-US"
+          }
         }
       ],
       "segmentation_applied": true
@@ -930,22 +940,32 @@
       "text": "Tell your friends about Sara’s and Mike’s summer stories.",
       "matches": [
         {
-          "matched_form": "Sara",
+          "matched_form": "Sara’s",
           "display": "Sara",
           "spoken_text": "Sara",
           "spoken_language": "en-US",
           "origin_language": "en-US",
           "verification_status": "verified",
-          "category": "person"
+          "category": "person",
+          "possessive_suffix": {
+            "display": "’s",
+            "attached_to_base_request": true,
+            "spoken_language": "en-US"
+          }
         },
         {
-          "matched_form": "Mike",
+          "matched_form": "Mike’s",
           "display": "Mike",
           "spoken_text": "Mike",
           "spoken_language": "en-US",
           "origin_language": "en-US",
           "verification_status": "verified",
-          "category": "person"
+          "category": "person",
+          "possessive_suffix": {
+            "display": "’s",
+            "attached_to_base_request": true,
+            "spoken_language": "en-US"
+          }
         }
       ],
       "segmentation_applied": true
@@ -1616,13 +1636,18 @@
       "text": "Retell Mike’s summer story: family, volunteering, places, and activity.",
       "matches": [
         {
-          "matched_form": "Mike",
+          "matched_form": "Mike’s",
           "display": "Mike",
           "spoken_text": "Mike",
           "spoken_language": "en-US",
           "origin_language": "en-US",
           "verification_status": "verified",
-          "category": "person"
+          "category": "person",
+          "possessive_suffix": {
+            "display": "’s",
+            "attached_to_base_request": true,
+            "spoken_language": "en-US"
+          }
         }
       ],
       "segmentation_applied": true

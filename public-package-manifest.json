@@ -1,9 +1,9 @@
 {
   "slug": "lesson4",
-  "version": "clear-pronunciation-v20260723",
-  "master_video": "lesson4-clear-pronunciation-v20260723.mp4",
-  "master_video_bytes": 23722300,
-  "source_master_video_bytes": 34448036,
+  "version": "possessive-mixed-language-cn-audio-20260724-v2",
+  "master_video": "lesson4-possessive-mixed-language-cn-audio-20260724-v2.mp4",
+  "master_video_bytes": 24415470,
+  "source_master_video_bytes": 35444315,
   "public_video_transcoded": true,
   "hosting_single_file_limit_bytes": 26214400,
   "interactive_speed_buttons": [
@@ -18,5 +18,5 @@
   "default_speed": 1,
   "seek_seconds": 15,
   "ascii_public_asset_paths": true,
-  "copied_asset_count": 35
+  "copied_asset_count": 36
 }
