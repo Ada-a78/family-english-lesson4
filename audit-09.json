@@ -1,0 +1,87 @@
+{
+  "policy_version": "self-correction-final-pcm-offline-backcheck-v1",
+  "item_count": 3,
+  "raw_ipa_sent_to_ordinary_tts": false,
+  "network_audio_upload": false,
+  "items": [
+    {
+      "target": "worked",
+      "expected_ipa": "/wɝːkt/",
+      "authoritative_source_url": "https://www.merriam-webster.com/dictionary/worked",
+      "accepted_asr_labels": [
+        "worked"
+      ],
+      "rejected_asr_confusions": [
+        "walk",
+        "walked",
+        "word",
+        "work"
+      ],
+      "recognized_words": [
+        "worked",
+        "worked"
+      ],
+      "rejected_confusion_hits": [],
+      "pcm_sha256": "2733dd185c83b9a515e295428ef38cc523774a6c8cfa5025572878a4662e366a",
+      "network_audio_upload": false,
+      "checks": {
+        "target_recognized_twice": true,
+        "no_rejected_confusion": true
+      },
+      "status": "passed"
+    },
+    {
+      "target": "university",
+      "expected_ipa": "/ˌjuːnəˈvɝːsəti/",
+      "authoritative_source_url": "https://dictionary.cambridge.org/pronunciation/english/university",
+      "accepted_asr_labels": [
+        "university"
+      ],
+      "rejected_asr_confusions": [
+        "diversity",
+        "universe",
+        "universities"
+      ],
+      "recognized_words": [
+        "[unk]",
+        "university",
+        "university"
+      ],
+      "rejected_confusion_hits": [],
+      "pcm_sha256": "9c0f3dde7cebacd4ca55c2d17d89f231eb0d100da3afc0d36ad7fa8d882b9e44",
+      "network_audio_upload": false,
+      "checks": {
+        "target_recognized_twice": true,
+        "no_rejected_confusion": true
+      },
+      "status": "passed"
+    },
+    {
+      "target": "Canadian",
+      "expected_ipa": "/kəˈneɪ.di.ən/",
+      "authoritative_source_url": "https://dictionary.cambridge.org/us/pronunciation/english/canadian",
+      "accepted_asr_labels": [
+        "canadian"
+      ],
+      "rejected_asr_confusions": [
+        "canada",
+        "candidate",
+        "canned",
+        "canyon"
+      ],
+      "recognized_words": [
+        "canadian",
+        "canadian"
+      ],
+      "rejected_confusion_hits": [],
+      "pcm_sha256": "427dda4d6baa83a27fd4daa7f9a993b31809b360f69846c12516c51a3e308314",
+      "network_audio_upload": false,
+      "checks": {
+        "target_recognized_twice": true,
+        "no_rejected_confusion": true
+      },
+      "status": "passed"
+    }
+  ],
+  "status": "passed"
+}

@@ -8,7 +8,7 @@
     "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）",
     "external_delta: 本课未提供课外资源"
   ],
-  "synthesis_context_count": 143,
+  "synthesis_context_count": 155,
   "proper_noun_occurrence_count": 58,
   "language_switch_counts": {
     "en-US": 54,
@@ -86,7 +86,7 @@
         "Unit 1 Lesson 1 与 Lesson 4",
         "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
       ],
-      "synthesized_occurrences": 14
+      "synthesized_occurrences": 15
     },
     {
       "display": "University of Toronto",
@@ -140,7 +140,7 @@
         "Unit 1 Lesson 4；Word List 第101页",
         "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
       ],
-      "synthesized_occurrences": 3
+      "synthesized_occurrences": 2
     },
     {
       "display": "Ottawa",
@@ -443,8 +443,20 @@
       "segmentation_applied": true
     },
     {
-      "context": "retrieval_practice.self_correction[1].target_model",
+      "context": "retrieval_practice.self_correction[1].spoken_cue_segments[2].english",
+      "text": "work",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.self_correction[1].spoken_cue_segments[4].english",
       "text": "worked",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.self_correction[1].spoken_why_segments[2].english",
+      "text": "walk",
       "matches": [],
       "segmentation_applied": true
     },
@@ -474,7 +486,13 @@
       "segmentation_applied": true
     },
     {
-      "context": "retrieval_practice.self_correction[2].target_model",
+      "context": "retrieval_practice.self_correction[2].spoken_cue_segments[2].english",
+      "text": "university",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.self_correction[2].spoken_why_segments[2].english",
       "text": "university",
       "matches": [],
       "segmentation_applied": true
@@ -496,7 +514,29 @@
       "segmentation_applied": true
     },
     {
-      "context": "retrieval_practice.self_correction[3].target_model",
+      "context": "retrieval_practice.self_correction[3].spoken_cue_segments[2].english",
+      "text": "Canadian",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.self_correction[3].spoken_why_segments[2].english",
+      "text": "Canada",
+      "matches": [
+        {
+          "matched_form": "Canada",
+          "display": "Canada",
+          "spoken_text": "Canada",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "country"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "retrieval_practice.self_correction[3].spoken_why_segments[4].english",
       "text": "Canadian",
       "matches": [],
       "segmentation_applied": true
@@ -825,6 +865,12 @@
       "segmentation_applied": true
     },
     {
+      "context": "think_share.pages[1].title_narration_segments[1].english",
+      "text": "Activity 1",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
       "context": "think_share.pages[1].pairs[1].english",
       "text": "Do you know anything about Sara’s and Mike’s summer vacation?",
       "matches": [
@@ -864,6 +910,12 @@
     {
       "context": "think_share.pages[1].pairs[4].english",
       "text": "How did he/she get there?",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[2].title_narration_segments[1].english",
+      "text": "Activity 1–2",
       "matches": [],
       "segmentation_applied": true
     },
@@ -911,6 +963,12 @@
       "segmentation_applied": true
     },
     {
+      "context": "think_share.pages[3].title_narration_segments[1].english",
+      "text": "Project",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
       "context": "think_share.pages[3].pairs[1].english",
       "text": "Make an album about your summer vacation.",
       "matches": [],
@@ -925,6 +983,12 @@
     {
       "context": "think_share.pages[3].pairs[3].english",
       "text": "Talk about these questions with your friends.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[4].title_narration_segments[1].english",
+      "text": "Project",
       "matches": [],
       "segmentation_applied": true
     },
@@ -953,6 +1017,12 @@
       "segmentation_applied": true
     },
     {
+      "context": "think_share.pages[5].title_narration_segments[1].english",
+      "text": "Project",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
       "context": "think_share.pages[5].pairs[1].english",
       "text": "Write your summer story on a piece of paper and stick your photo or picture on it.",
       "matches": [],
@@ -961,6 +1031,12 @@
     {
       "context": "think_share.pages[5].pairs[2].english",
       "text": "Make your group’s summer vacation album and share it in class.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[6].title_narration_segments[1].english",
+      "text": "Project",
       "matches": [],
       "segmentation_applied": true
     },
@@ -983,6 +1059,12 @@
       "segmentation_applied": true
     },
     {
+      "context": "think_share.pages[7].title_narration_segments[1].english",
+      "text": "Letters and Sounds",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
       "context": "think_share.pages[7].pairs[1].english",
       "text": "I’d like you to meet a cute hare.",
       "matches": [],
@@ -997,6 +1079,12 @@
     {
       "context": "think_share.pages[7].pairs[3].english",
       "text": "Combing her beautiful white hair.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[8].title_narration_segments[1].english",
+      "text": "Letters and Sounds",
       "matches": [],
       "segmentation_applied": true
     },
@@ -1029,6 +1117,12 @@
       "segmentation_applied": true
     },
     {
+      "context": "think_share.pages[9].title_narration_segments[1].english",
+      "text": "Listen, write and read aloud",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
       "context": "think_share.pages[9].pairs[1].english",
       "text": "Be careful. The water is hot.",
       "matches": [],
@@ -1043,6 +1137,12 @@
     {
       "context": "think_share.pages[9].pairs[3].english",
       "text": "She has long hair.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "think_share.pages[10].title_narration_segments[1].english",
+      "text": "Listen, write and read aloud",
       "matches": [],
       "segmentation_applied": true
     },
@@ -1151,12 +1251,6 @@
       "segmentation_applied": true
     },
     {
-      "context": "vocabulary[1].headword_repeat",
-      "text": "daytime",
-      "matches": [],
-      "segmentation_applied": true
-    },
-    {
       "context": "vocabulary[2].headword",
       "text": "one another",
       "matches": [],
@@ -1171,12 +1265,6 @@
     {
       "context": "vocabulary[2].sentence",
       "text": "They found it hard to say goodbye to one another.",
-      "matches": [],
-      "segmentation_applied": true
-    },
-    {
-      "context": "vocabulary[2].headword_repeat",
-      "text": "one another",
       "matches": [],
       "segmentation_applied": true
     },
@@ -1228,12 +1316,6 @@
       "segmentation_applied": true
     },
     {
-      "context": "vocabulary[3].headword_repeat",
-      "text": "fly back",
-      "matches": [],
-      "segmentation_applied": true
-    },
-    {
       "context": "vocabulary[4].headword",
       "text": "university",
       "matches": [],
@@ -1248,12 +1330,6 @@
     {
       "context": "vocabulary[4].sentence",
       "text": "They walked around two universities.",
-      "matches": [],
-      "segmentation_applied": true
-    },
-    {
-      "context": "vocabulary[4].headword_repeat",
-      "text": "university",
       "matches": [],
       "segmentation_applied": true
     },
@@ -1310,22 +1386,6 @@
           "origin_language": "en-US",
           "verification_status": "verified",
           "category": "country"
-        }
-      ],
-      "segmentation_applied": true
-    },
-    {
-      "context": "vocabulary[5].headword_repeat",
-      "text": "Toronto",
-      "matches": [
-        {
-          "matched_form": "Toronto",
-          "display": "Toronto",
-          "spoken_text": "Toronto",
-          "spoken_language": "en-US",
-          "origin_language": "en-US",
-          "verification_status": "verified",
-          "category": "city"
         }
       ],
       "segmentation_applied": true
@@ -1390,6 +1450,12 @@
       "segmentation_applied": true
     },
     {
+      "context": "grammar[2].narration_segments[2].english",
+      "text": "so",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
       "context": "grammar[2].examples[1]",
       "text": "The camp was not far away from home, so they went there by bus.",
       "matches": [],
@@ -1398,6 +1464,12 @@
     {
       "context": "grammar[2].examples[2]",
       "text": "It was sunny, so we played outside.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "grammar[3].narration_segments[1].english",
+      "text": "find it hard to do",
       "matches": [],
       "segmentation_applied": true
     },
