@@ -1,0 +1,59 @@
+{
+  "policy_version": "embedded-low-friction-guided-retrieval-v1",
+  "round_count": 3,
+  "answer_hidden_before_attempt_count": 3,
+  "slow_follow_and_repeat_count": 3,
+  "child_facing_schedule_slide_present": false,
+  "learner_must_self_schedule_review": false,
+  "rows": [
+    {
+      "context": "completion.guided_retrieval[1]",
+      "level": "结尾第1关：选关键词",
+      "answer_hidden_before_attempt": true,
+      "attempt_instruction_visible_and_spoken": true,
+      "mixed_language_attempt_instruction_routed_by_segment": true,
+      "countdown_visible_and_spoken": true,
+      "wait_seconds": 5.0,
+      "answer_english_and_chinese_visible_and_spoken": true,
+      "slow_answer_rate_ratio": 0.75,
+      "slow_answer_source_pcm_sha256": "376fbc23e9e7323e7a90cbfeb4dd64a06ef641f2e3b77bacc8f8b281b7ec364f",
+      "slow_answer_pcm_sha256": "50dc1986f052e64a7d96e8a5dd1385c3972429da487ee1e16b3350328ef5c6b1",
+      "learner_repeat_seconds": 7.0,
+      "child_facing_schedule_delegation": false,
+      "status": "passed"
+    },
+    {
+      "context": "completion.guided_retrieval[2]",
+      "level": "结尾第2关：句型补全",
+      "answer_hidden_before_attempt": true,
+      "attempt_instruction_visible_and_spoken": true,
+      "mixed_language_attempt_instruction_routed_by_segment": true,
+      "countdown_visible_and_spoken": true,
+      "wait_seconds": 6.0,
+      "answer_english_and_chinese_visible_and_spoken": true,
+      "slow_answer_rate_ratio": 0.75,
+      "slow_answer_source_pcm_sha256": "65c3431b7319d7aa0c8b54c9697853d8619bca738be3471790c7e3a404162e29",
+      "slow_answer_pcm_sha256": "e9c1b14eb8ac2c196716686032b072f38f090e2635487ab8914831c4335ca07a",
+      "learner_repeat_seconds": 7.0,
+      "child_facing_schedule_delegation": false,
+      "status": "passed"
+    },
+    {
+      "context": "completion.guided_retrieval[3]",
+      "level": "结尾第3关：三问成故事",
+      "answer_hidden_before_attempt": true,
+      "attempt_instruction_visible_and_spoken": true,
+      "mixed_language_attempt_instruction_routed_by_segment": true,
+      "countdown_visible_and_spoken": true,
+      "wait_seconds": 6.0,
+      "answer_english_and_chinese_visible_and_spoken": true,
+      "slow_answer_rate_ratio": 0.75,
+      "slow_answer_source_pcm_sha256": "1784d73302739176537d0be28d617370900ebcbcd65e216b81357ade25b0925c",
+      "slow_answer_pcm_sha256": "281d211999b9a7b9416abd89ee8de2e7a56d62ee291036c4a5a6b75b07d376d1",
+      "learner_repeat_seconds": 9.0,
+      "child_facing_schedule_delegation": false,
+      "status": "passed"
+    }
+  ],
+  "status": "passed"
+}

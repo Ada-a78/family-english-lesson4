@@ -17,6 +17,8 @@
     "work",
     "worked",
     "work",
+    "worked",
+    "work",
     "worked"
   ],
   "accepted_asr_labels": {
@@ -28,6 +30,8 @@
     ]
   },
   "recognized_words": [
+    "work",
+    "worked",
     "work",
     "worked",
     "work",

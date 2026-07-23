@@ -1,9 +1,9 @@
 {
   "slug": "lesson4",
-  "version": "ipa-epsilon-air-past-inventory-20260724-v3",
-  "master_video": "lesson4-ipa-epsilon-air-past-inventory-20260724-v3.mp4",
-  "master_video_bytes": 24928127,
-  "source_master_video_bytes": 39292841,
+  "version": "guided-retrieval-frame-parity-20260724-v4",
+  "master_video": "lesson4-guided-retrieval-frame-parity-20260724-v4.mp4",
+  "master_video_bytes": 24080823,
+  "source_master_video_bytes": 41313918,
   "public_video_transcoded": true,
   "hosting_single_file_limit_bytes": 26214400,
   "interactive_speed_buttons": [

@@ -1,0 +1,272 @@
+{
+  "policy_version": "possessive-inflection-and-mixed-name-component-v1",
+  "possessive_rule": "English possessive 's is /s/, /z/, or /ɪz/ according to the final spoken sound; it must stay attached to the base word in one en-US request",
+  "possessive_items": [
+    {
+      "surface": "Children's",
+      "base": "Children",
+      "required_suffix_realization": "/z/",
+      "expected_ipa": "/ˈtʃɪldrənz/",
+      "actual_synthesis_text": "Children's",
+      "authoritative_source_url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/possessive-s",
+      "accepted_asr_labels": [
+        "children's"
+      ],
+      "rejected_asr_confusions": [
+        "children"
+      ],
+      "recognized_words": [
+        "[unk]",
+        "children's",
+        "children's"
+      ],
+      "timeline_route_occurrences": [],
+      "pcm_sha256": "55cbe55ebecbeec2f4525efa090bb3f450fdae9b7857c0cc3afe77d387b97797",
+      "final_pcm_metrics": {
+        "peak_amplitude": 21485,
+        "rms_amplitude": 4504.8,
+        "effective_sound_seconds": 0.72,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "checks": {
+        "expected_surface_recognized_twice": true,
+        "base_without_required_ending_not_recognized": true,
+        "suffix_joined_to_base_in_every_timeline_occurrence": true,
+        "no_isolated_apostrophe_tts_request": true
+      },
+      "status": "passed"
+    },
+    {
+      "surface": "Sara’s",
+      "base": "Sara",
+      "required_suffix_realization": "/z/",
+      "expected_ipa": "/ˈsɛrəz/",
+      "actual_synthesis_text": "Sara's",
+      "authoritative_source_url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/possessive-s",
+      "accepted_asr_labels": [
+        "sara's",
+        "sarah's"
+      ],
+      "rejected_asr_confusions": [
+        "sara",
+        "sarah"
+      ],
+      "recognized_words": [
+        "sarah's",
+        "sarah's"
+      ],
+      "timeline_route_occurrences": [
+        {
+          "surface": "Sara’s",
+          "base_display": "Sara",
+          "synthesis_text": "Sara's",
+          "spoken_language": "en-US",
+          "suffix_attached_to_base_request": true,
+          "isolated_punctuation_tts_request": false,
+          "status": "passed",
+          "context": "think_share.pages[1].pairs[1].english"
+        },
+        {
+          "surface": "Sara’s",
+          "base_display": "Sara",
+          "synthesis_text": "Sara's",
+          "spoken_language": "en-US",
+          "suffix_attached_to_base_request": true,
+          "isolated_punctuation_tts_request": false,
+          "status": "passed",
+          "context": "think_share.pages[2].pairs[2].english"
+        }
+      ],
+      "pcm_sha256": "f9ea4c76a070ed113646c4f8f1cb35ac8b6ef4834eafe89c5917e819bee3bfc0",
+      "final_pcm_metrics": {
+        "peak_amplitude": 23549,
+        "rms_amplitude": 4420.2,
+        "effective_sound_seconds": 0.58,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "checks": {
+        "expected_surface_recognized_twice": true,
+        "base_without_required_ending_not_recognized": true,
+        "suffix_joined_to_base_in_every_timeline_occurrence": true,
+        "no_isolated_apostrophe_tts_request": true
+      },
+      "status": "passed"
+    },
+    {
+      "surface": "Mike’s",
+      "base": "Mike",
+      "required_suffix_realization": "/s/",
+      "expected_ipa": "/maɪks/",
+      "actual_synthesis_text": "Mike's",
+      "authoritative_source_url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/possessive-s",
+      "accepted_asr_labels": [
+        "mike's"
+      ],
+      "rejected_asr_confusions": [
+        "mike"
+      ],
+      "recognized_words": [
+        "[unk]",
+        "mike's",
+        "mike's"
+      ],
+      "timeline_route_occurrences": [
+        {
+          "surface": "Mike’s",
+          "base_display": "Mike",
+          "synthesis_text": "Mike's",
+          "spoken_language": "en-US",
+          "suffix_attached_to_base_request": true,
+          "isolated_punctuation_tts_request": false,
+          "status": "passed",
+          "context": "think_share.pages[1].pairs[1].english"
+        },
+        {
+          "surface": "Mike’s",
+          "base_display": "Mike",
+          "synthesis_text": "Mike's",
+          "spoken_language": "en-US",
+          "suffix_attached_to_base_request": true,
+          "isolated_punctuation_tts_request": false,
+          "status": "passed",
+          "context": "think_share.pages[2].pairs[2].english"
+        },
+        {
+          "surface": "Mike’s",
+          "base_display": "Mike",
+          "synthesis_text": "Mike's",
+          "spoken_language": "en-US",
+          "suffix_attached_to_base_request": true,
+          "isolated_punctuation_tts_request": false,
+          "status": "passed",
+          "context": "retrieval_practice.checkpoints[4].question"
+        }
+      ],
+      "pcm_sha256": "0dbb1cadcd204945006fc0377f5181db575c31ad47078ad3b12edac3407d2a40",
+      "final_pcm_metrics": {
+        "peak_amplitude": 23191,
+        "rms_amplitude": 4111.76,
+        "effective_sound_seconds": 0.45,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "checks": {
+        "expected_surface_recognized_twice": true,
+        "base_without_required_ending_not_recognized": true,
+        "suffix_joined_to_base_in_every_timeline_occurrence": true,
+        "no_isolated_apostrophe_tts_request": true
+      },
+      "status": "passed"
+    },
+    {
+      "surface": "group’s",
+      "base": "group",
+      "required_suffix_realization": "/s/",
+      "expected_ipa": "/ɡrups/",
+      "actual_synthesis_text": "group's",
+      "authoritative_source_url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/possessive-s",
+      "accepted_asr_labels": [
+        "group's"
+      ],
+      "rejected_asr_confusions": [
+        "group"
+      ],
+      "recognized_words": [
+        "group's",
+        "group's"
+      ],
+      "timeline_route_occurrences": [
+        {
+          "surface": "group’s",
+          "base_display": "group",
+          "synthesis_text": "Make your group’s summer vacation album and share it in class.",
+          "spoken_language": "en-US",
+          "suffix_attached_to_base_request": true,
+          "isolated_punctuation_tts_request": false,
+          "context": "think_share.pages[5].pairs[2].english",
+          "status": "passed"
+        }
+      ],
+      "pcm_sha256": "89a65b0b315d7cb74fc14db57a316fad69564fc9c1a7fc88311960af6af617a7",
+      "final_pcm_metrics": {
+        "peak_amplitude": 17245,
+        "rms_amplitude": 4203.35,
+        "effective_sound_seconds": 0.53,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "checks": {
+        "expected_surface_recognized_twice": true,
+        "base_without_required_ending_not_recognized": true,
+        "suffix_joined_to_base_in_every_timeline_occurrence": true,
+        "no_isolated_apostrophe_tts_request": true
+      },
+      "status": "passed"
+    }
+  ],
+  "mixed_name_english_components": [
+    {
+      "surface": "Hulunbuir Grassland",
+      "component": "Grassland",
+      "required_language": "en-US",
+      "expected_ipa": "/ˈɡræs.lænd/",
+      "authoritative_source_url": "https://dictionary.cambridge.org/us/pronunciation/english/grassland",
+      "accepted_asr_labels": [
+        "grassland"
+      ],
+      "rejected_asr_confusions": [
+        "grass",
+        "land"
+      ],
+      "recognized_words": [
+        "grassland",
+        "grassland"
+      ],
+      "pcm_sha256": "8abd08af9f6a69f3784191aeced0f932eb4fd4bd63ac47050c86ee2ad7366eee",
+      "final_pcm_metrics": {
+        "peak_amplitude": 23784,
+        "rms_amplitude": 4842.02,
+        "effective_sound_seconds": 0.74,
+        "clipped_sample_count": 0,
+        "checks": {
+          "not_silent": true,
+          "audible_body_present": true,
+          "not_clipped": true
+        },
+        "status": "passed"
+      },
+      "checks": {
+        "expected_surface_recognized_twice": true,
+        "base_without_required_ending_not_recognized": true,
+        "component_routed_as_en_US": true
+      },
+      "status": "passed"
+    }
+  ],
+  "raw_apostrophe_only_tts_request_count": 0,
+  "mixed_english_component_translated_to_chinese_count": 0,
+  "network_audio_upload": false,
+  "status": "passed"
+}

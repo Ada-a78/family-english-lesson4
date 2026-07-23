@@ -8,10 +8,10 @@
     "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）",
     "external_delta: 本课未提供课外资源"
   ],
-  "synthesis_context_count": 170,
-  "proper_noun_occurrence_count": 60,
+  "synthesis_context_count": 183,
+  "proper_noun_occurrence_count": 63,
   "language_switch_counts": {
-    "en-US": 56,
+    "en-US": 59,
     "zh-CN": 3,
     "mixed": 1
   },
@@ -32,7 +32,7 @@
         "全书人物表第1页；Lesson 4 等",
         "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
       ],
-      "synthesized_occurrences": 12
+      "synthesized_occurrences": 13
     },
     {
       "display": "Mike",
@@ -50,7 +50,7 @@
         "全书人物表第1页；多课主对话",
         "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
       ],
-      "synthesized_occurrences": 18
+      "synthesized_occurrences": 19
     },
     {
       "display": "Beijing",
@@ -86,7 +86,7 @@
         "Unit 1 Lesson 1 与 Lesson 4",
         "lesson_delta: Unit 1 Lesson 4 教材第11–14页（PDF第17–20页）"
       ],
-      "synthesized_occurrences": 15
+      "synthesized_occurrences": 16
     },
     {
       "display": "University of Toronto",
@@ -1869,6 +1869,113 @@
     {
       "context": "quiz[3].answer",
       "text": "They watched an ice hockey game together.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "completion.guided_retrieval[1].question",
+      "text": "What did Sara and her friends do in the daytime and in the evening?",
+      "matches": [
+        {
+          "matched_form": "Sara",
+          "display": "Sara",
+          "spoken_text": "Sara",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "completion.guided_retrieval[1].attempt_narration_segments[2].english",
+      "text": "sports",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "completion.guided_retrieval[1].attempt_narration_segments[4].english",
+      "text": "stories",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "completion.guided_retrieval[1].answer",
+      "text": "They did sports in the daytime and told stories in the evening.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "completion.guided_retrieval[2].question",
+      "text": "What did Mike do in Canada?",
+      "matches": [
+        {
+          "matched_form": "Mike",
+          "display": "Mike",
+          "spoken_text": "Mike",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "person"
+        },
+        {
+          "matched_form": "Canada",
+          "display": "Canada",
+          "spoken_text": "Canada",
+          "spoken_language": "en-US",
+          "origin_language": "en-US",
+          "verification_status": "verified",
+          "category": "country"
+        }
+      ],
+      "segmentation_applied": true
+    },
+    {
+      "context": "completion.guided_retrieval[2].attempt_narration_segments[2].english",
+      "text": "volunteer",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "completion.guided_retrieval[2].attempt_narration_segments[4].english",
+      "text": "museums",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "completion.guided_retrieval[2].answer",
+      "text": "He worked as a volunteer and visited museums.",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "completion.guided_retrieval[3].question",
+      "text": "Which three questions help you write a summer story?",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "completion.guided_retrieval[3].attempt_narration_segments[2].english",
+      "text": "Where",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "completion.guided_retrieval[3].attempt_narration_segments[4].english",
+      "text": "How",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "completion.guided_retrieval[3].attempt_narration_segments[6].english",
+      "text": "What",
+      "matches": [],
+      "segmentation_applied": true
+    },
+    {
+      "context": "completion.guided_retrieval[3].answer",
+      "text": "The three questions are where you went, how you got there, and what you did there.",
       "matches": [],
       "segmentation_applied": true
     },
